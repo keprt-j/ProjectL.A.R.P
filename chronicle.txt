@@ -3567,3 +3567,5 @@ and our sacred Honor.
 [2026-11-28 21:26:30Z] roll=39 line 9/39 — The name's Bond. James Bond.
 [2026-11-28 21:26:30Z] roll=39 line 10/39 — That is so fetch.
 [2026-11-28 21:26:30Z] roll=39 line 11/39 — We rob banks.
+[2026-11-28 21:26:30Z] roll=39 line 12/39 — The first rule of Fight Club is: you do not talk about Fight Club.
+[2026-11-28 21:26:30Z] roll=39 line 13/39 — Praise the Sun!
