@@ -3577,3 +3577,5 @@ and our sacred Honor.
 [2026-11-28 21:26:30Z] roll=39 line 19/39 — I used to be an adventurer like you. Then I took an arrow in the knee.
 [2026-11-28 21:26:30Z] roll=39 line 20/39 — Resistance is futile.
 [2026-11-28 21:26:30Z] roll=39 line 21/39 — Elementary, my dear Watson.
+[2026-11-28 21:26:30Z] roll=39 line 22/39 — To infinity and beyond!
+[2026-11-28 21:26:30Z] roll=39 line 23/39 — You talking to me?
