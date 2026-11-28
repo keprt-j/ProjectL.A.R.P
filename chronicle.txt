@@ -3573,3 +3573,5 @@ and our sacred Honor.
 [2026-11-28 21:26:30Z] roll=39 line 15/39 — Make it so.
 [2026-11-28 21:26:30Z] roll=39 line 16/39 — Houston, we have a problem.
 [2026-11-28 21:26:30Z] roll=39 line 17/39 — Houston, we have a problem.
+[2026-11-28 21:26:30Z] roll=39 line 18/39 — Excelsior!
+[2026-11-28 21:26:30Z] roll=39 line 19/39 — I used to be an adventurer like you. Then I took an arrow in the knee.
