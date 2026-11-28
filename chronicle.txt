@@ -3583,3 +3583,5 @@ and our sacred Honor.
 [2026-11-28 21:26:30Z] roll=39 line 25/39 — It's dangerous to go alone! Take this.
 [2026-11-28 21:26:30Z] roll=39 line 26/39 — Excelsior!
 [2026-11-28 21:26:30Z] roll=39 line 27/39 — Praise the Sun!
+[2026-11-28 21:26:30Z] roll=39 line 28/39 — Elementary, my dear Watson.
+[2026-11-28 21:26:30Z] roll=39 line 29/39 — Shaken, not stirred.
