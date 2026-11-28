@@ -3581,3 +3581,5 @@ and our sacred Honor.
 [2026-11-28 21:26:30Z] roll=39 line 23/39 — You talking to me?
 [2026-11-28 21:26:30Z] roll=39 line 24/39 — With great power comes great responsibility.
 [2026-11-28 21:26:30Z] roll=39 line 25/39 — It's dangerous to go alone! Take this.
+[2026-11-28 21:26:30Z] roll=39 line 26/39 — Excelsior!
+[2026-11-28 21:26:30Z] roll=39 line 27/39 — Praise the Sun!
