@@ -3587,3 +3587,5 @@ and our sacred Honor.
 [2026-11-28 21:26:30Z] roll=39 line 29/39 — Shaken, not stirred.
 [2026-11-28 21:26:30Z] roll=39 line 30/39 — Just keep swimming.
 [2026-11-28 21:26:30Z] roll=39 line 31/39 — Elementary, my dear Watson.
+[2026-11-28 21:26:30Z] roll=39 line 32/39 — I'll have what she's having.
+[2026-11-28 21:26:30Z] roll=39 line 33/39 — Shaken, not stirred.
