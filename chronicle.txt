@@ -3605,3 +3605,5 @@ and our sacred Honor.
 [2026-11-29 21:29:12Z] roll=30 line 8/30 — We rob banks.
 [2026-11-29 21:29:12Z] roll=30 line 9/30 — Clear eyes, full hearts, can't lose.
 [2026-11-29 21:29:12Z] roll=30 line 10/30 — Why so serious?
+[2026-11-29 21:29:12Z] roll=30 line 11/30 — Elementary, my dear Watson.
+[2026-11-29 21:29:12Z] roll=30 line 12/30 — It's dangerous to go alone! Take this.
