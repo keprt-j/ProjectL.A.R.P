@@ -3609,3 +3609,5 @@ and our sacred Honor.
 [2026-11-29 21:29:12Z] roll=30 line 12/30 — It's dangerous to go alone! Take this.
 [2026-11-29 21:29:12Z] roll=30 line 13/30 — Fear is the mind-killer.
 [2026-11-29 21:29:12Z] roll=30 line 14/30 — Stay awhile and listen.
+[2026-11-29 21:29:12Z] roll=30 line 15/30 — I'll have what she's having.
+[2026-11-29 21:29:12Z] roll=30 line 16/30 — Clear eyes, full hearts, can't lose.
