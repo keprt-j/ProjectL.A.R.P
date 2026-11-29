@@ -3597,3 +3597,5 @@ and our sacred Honor.
 [2026-11-28 21:26:30Z] roll=39 line 39/39 — You shall not pass!
 [2026-11-29 21:29:12Z] roll=30 line 1/30 — Let us go on and take the adventure that shall fall to us.
 [2026-11-29 21:29:12Z] roll=30 line 2/30 — All your base are belong to us.
+[2026-11-29 21:29:12Z] roll=30 line 3/30 — I'm going to make him an offer he can't refuse.
+[2026-11-29 21:29:12Z] roll=30 line 4/30 — One does not simply walk into Mordor.
