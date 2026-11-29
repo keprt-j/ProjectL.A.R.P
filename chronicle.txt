@@ -3595,3 +3595,5 @@ and our sacred Honor.
 [2026-11-28 21:26:30Z] roll=39 line 37/39 — To boldly go where no one has gone before.
 [2026-11-28 21:26:30Z] roll=39 line 38/39 — Why so serious?
 [2026-11-28 21:26:30Z] roll=39 line 39/39 — You shall not pass!
+[2026-11-29 21:29:12Z] roll=30 line 1/30 — Let us go on and take the adventure that shall fall to us.
+[2026-11-29 21:29:12Z] roll=30 line 2/30 — All your base are belong to us.
