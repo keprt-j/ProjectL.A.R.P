@@ -3617,3 +3617,5 @@ and our sacred Honor.
 [2026-11-29 21:29:12Z] roll=30 line 20/30 — This is the way.
 [2026-11-29 21:29:12Z] roll=30 line 21/30 — We didn't know we were making memories, we just knew we were having fun.
 [2026-11-29 21:29:12Z] roll=30 line 22/30 — We rob banks.
+[2026-11-29 21:29:12Z] roll=30 line 23/30 — One does not simply walk into Mordor.
+[2026-11-29 21:29:12Z] roll=30 line 24/30 — Here's Johnny!
