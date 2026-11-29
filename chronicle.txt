@@ -3621,3 +3621,5 @@ and our sacred Honor.
 [2026-11-29 21:29:12Z] roll=30 line 24/30 — Here's Johnny!
 [2026-11-29 21:29:12Z] roll=30 line 25/30 — Would you kindly?
 [2026-11-29 21:29:12Z] roll=30 line 26/30 — Would you kindly?
+[2026-11-29 21:29:12Z] roll=30 line 27/30 — I drink your milkshake!
+[2026-11-29 21:29:12Z] roll=30 line 28/30 — I'll have what she's having.
