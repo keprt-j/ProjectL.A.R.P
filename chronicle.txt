@@ -3629,3 +3629,5 @@ and our sacred Honor.
 [2026-12-01 04:18:19Z] roll=8 line 2/8 — Elementary, my dear Watson.
 [2026-12-01 04:18:19Z] roll=8 line 3/8 — All that is gold does not glitter.
 [2026-12-01 04:18:19Z] roll=8 line 4/8 — Do or do not. There is no try.
+[2026-12-01 04:18:19Z] roll=8 line 5/8 — Clear eyes, full hearts, can't lose.
+[2026-12-01 04:18:19Z] roll=8 line 6/8 — It's alive! It's alive!
