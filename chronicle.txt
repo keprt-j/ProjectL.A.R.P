@@ -3627,3 +3627,5 @@ and our sacred Honor.
 [2026-11-29 21:29:12Z] roll=30 line 30/30 — In a hole in the ground there lived a hobbit.
 [2026-12-01 04:18:19Z] roll=8 line 1/8 — Would you kindly?
 [2026-12-01 04:18:19Z] roll=8 line 2/8 — Elementary, my dear Watson.
+[2026-12-01 04:18:19Z] roll=8 line 3/8 — All that is gold does not glitter.
+[2026-12-01 04:18:19Z] roll=8 line 4/8 — Do or do not. There is no try.
