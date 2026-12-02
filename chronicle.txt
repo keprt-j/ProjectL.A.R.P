@@ -3644,3 +3644,5 @@ and our sacred Honor.
 [2026-12-02 12:01:44Z] roll=73 line 9/73 — Just keep swimming.
 [2026-12-02 12:01:44Z] roll=73 line 10/73 — Engage.
 [2026-12-02 12:01:44Z] roll=73 line 11/73 — Let us go on and take the adventure that shall fall to us.
+[2026-12-02 12:01:44Z] roll=73 line 12/73 — I want to believe.
+[2026-12-02 12:01:44Z] roll=73 line 13/73 — Fear is the mind-killer.
