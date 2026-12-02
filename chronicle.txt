@@ -3652,3 +3652,5 @@ and our sacred Honor.
 [2026-12-02 12:01:44Z] roll=73 line 17/73 — Make it so.
 [2026-12-02 12:01:44Z] roll=73 line 18/73 — This is the way.
 [2026-12-02 12:01:44Z] roll=73 line 19/73 — Shaken, not stirred.
+[2026-12-02 12:01:44Z] roll=73 line 20/73 — It's alive! It's alive!
+[2026-12-02 12:01:44Z] roll=73 line 21/73 — Show me the money!
