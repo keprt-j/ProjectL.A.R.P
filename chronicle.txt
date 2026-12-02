@@ -3682,3 +3682,5 @@ and our sacred Honor.
 [2026-12-02 12:01:44Z] roll=73 line 47/73 — How you doin'?
 [2026-12-02 12:01:44Z] roll=73 line 48/73 — The spice must flow.
 [2026-12-02 12:01:44Z] roll=73 line 49/73 — Clear eyes, full hearts, can't lose.
+[2026-12-02 12:01:44Z] roll=73 line 50/73 — Call me Ishmael.
+[2026-12-02 12:01:44Z] roll=73 line 51/73 — Would you kindly?
