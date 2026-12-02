@@ -3670,3 +3670,5 @@ and our sacred Honor.
 [2026-12-02 12:01:44Z] roll=73 line 35/73 — Houston, we have a problem.
 [2026-12-02 12:01:44Z] roll=73 line 36/73 — Houston, we have a problem.
 [2026-12-02 12:01:44Z] roll=73 line 37/73 — You can't handle the truth!
+[2026-12-02 12:01:44Z] roll=73 line 38/73 — A man chooses. A slave obeys.
+[2026-12-02 12:01:44Z] roll=73 line 39/73 — I'm the king of the world!
