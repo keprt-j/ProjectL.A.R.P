@@ -3656,3 +3656,5 @@ and our sacred Honor.
 [2026-12-02 12:01:44Z] roll=73 line 21/73 — Show me the money!
 [2026-12-02 12:01:44Z] roll=73 line 22/73 — Snakes. Why did it have to be snakes?
 [2026-12-02 12:01:44Z] roll=73 line 23/73 — Carpe diem. Seize the day.
+[2026-12-02 12:01:44Z] roll=73 line 24/73 — I'll have what she's having.
+[2026-12-02 12:01:44Z] roll=73 line 25/73 — How you doin'?
