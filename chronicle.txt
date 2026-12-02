@@ -3688,3 +3688,5 @@ and our sacred Honor.
 [2026-12-02 12:01:44Z] roll=73 line 53/73 — We were on a break!
 [2026-12-02 12:01:44Z] roll=73 line 54/73 — With great power comes great responsibility.
 [2026-12-02 12:01:44Z] roll=73 line 55/73 — Make it so.
+[2026-12-02 12:01:44Z] roll=73 line 56/73 — Nothing is true, everything is permitted.
+[2026-12-02 12:01:44Z] roll=73 line 57/73 — I used to be an adventurer like you. Then I took an arrow in the knee.
