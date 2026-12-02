@@ -3694,3 +3694,5 @@ and our sacred Honor.
 [2026-12-02 12:01:44Z] roll=73 line 59/73 — Shaken, not stirred.
 [2026-12-02 12:01:44Z] roll=73 line 60/73 — Shaken, not stirred.
 [2026-12-02 12:01:44Z] roll=73 line 61/73 — I'm going to make him an offer he can't refuse.
+[2026-12-02 12:01:44Z] roll=73 line 62/73 — Roads? Where we're going, we don't need roads.
+[2026-12-02 12:01:44Z] roll=73 line 63/73 — Toto, I've a feeling we're not in Kansas anymore.
