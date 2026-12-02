@@ -3654,3 +3654,5 @@ and our sacred Honor.
 [2026-12-02 12:01:44Z] roll=73 line 19/73 — Shaken, not stirred.
 [2026-12-02 12:01:44Z] roll=73 line 20/73 — It's alive! It's alive!
 [2026-12-02 12:01:44Z] roll=73 line 21/73 — Show me the money!
+[2026-12-02 12:01:44Z] roll=73 line 22/73 — Snakes. Why did it have to be snakes?
+[2026-12-02 12:01:44Z] roll=73 line 23/73 — Carpe diem. Seize the day.
