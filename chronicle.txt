@@ -3700,3 +3700,5 @@ and our sacred Honor.
 [2026-12-02 12:01:44Z] roll=73 line 65/73 — I am Iron Man.
 [2026-12-02 12:01:44Z] roll=73 line 66/73 — Get to the chopper!
 [2026-12-02 12:01:44Z] roll=73 line 67/73 — It's alive! It's alive!
+[2026-12-02 12:01:44Z] roll=73 line 68/73 — You had me at hello.
+[2026-12-02 12:01:44Z] roll=73 line 69/73 — It's alive! It's alive!
