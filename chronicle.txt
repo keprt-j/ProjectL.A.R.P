@@ -3662,3 +3662,5 @@ and our sacred Honor.
 [2026-12-02 12:01:44Z] roll=73 line 27/73 — We didn't know we were making memories, we just knew we were having fun.
 [2026-12-02 12:01:44Z] roll=73 line 28/73 — I want to believe.
 [2026-12-02 12:01:44Z] roll=73 line 29/73 — You talking to me?
+[2026-12-02 12:01:44Z] roll=73 line 30/73 — Stay awhile and listen.
+[2026-12-02 12:01:44Z] roll=73 line 31/73 — You died.
