@@ -3640,3 +3640,5 @@ and our sacred Honor.
 [2026-12-02 12:01:44Z] roll=73 line 5/73 — Toto, I've a feeling we're not in Kansas anymore.
 [2026-12-02 12:01:44Z] roll=73 line 6/73 — Just keep swimming.
 [2026-12-02 12:01:44Z] roll=73 line 7/73 — One does not simply walk into Mordor.
+[2026-12-02 12:01:44Z] roll=73 line 8/73 — I am Iron Man.
+[2026-12-02 12:01:44Z] roll=73 line 9/73 — Just keep swimming.
