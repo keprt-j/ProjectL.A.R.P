@@ -3692,3 +3692,5 @@ and our sacred Honor.
 [2026-12-02 12:01:44Z] roll=73 line 57/73 — I used to be an adventurer like you. Then I took an arrow in the knee.
 [2026-12-02 12:01:44Z] roll=73 line 58/73 — Not all those who wander are lost.
 [2026-12-02 12:01:44Z] roll=73 line 59/73 — Shaken, not stirred.
+[2026-12-02 12:01:44Z] roll=73 line 60/73 — Shaken, not stirred.
+[2026-12-02 12:01:44Z] roll=73 line 61/73 — I'm going to make him an offer he can't refuse.
