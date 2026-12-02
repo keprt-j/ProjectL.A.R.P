@@ -3676,3 +3676,5 @@ and our sacred Honor.
 [2026-12-02 12:01:44Z] roll=73 line 41/73 — Fear is the mind-killer.
 [2026-12-02 12:01:44Z] roll=73 line 42/73 — That is so fetch.
 [2026-12-02 12:01:44Z] roll=73 line 43/73 — Houston, we have a problem.
+[2026-12-02 12:01:44Z] roll=73 line 44/73 — Bazinga!
+[2026-12-02 12:01:44Z] roll=73 line 45/73 — Clear eyes, full hearts, can't lose.
