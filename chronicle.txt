@@ -3642,3 +3642,5 @@ and our sacred Honor.
 [2026-12-02 12:01:44Z] roll=73 line 7/73 — One does not simply walk into Mordor.
 [2026-12-02 12:01:44Z] roll=73 line 8/73 — I am Iron Man.
 [2026-12-02 12:01:44Z] roll=73 line 9/73 — Just keep swimming.
+[2026-12-02 12:01:44Z] roll=73 line 10/73 — Engage.
+[2026-12-02 12:01:44Z] roll=73 line 11/73 — Let us go on and take the adventure that shall fall to us.
