@@ -3678,3 +3678,5 @@ and our sacred Honor.
 [2026-12-02 12:01:44Z] roll=73 line 43/73 — Houston, we have a problem.
 [2026-12-02 12:01:44Z] roll=73 line 44/73 — Bazinga!
 [2026-12-02 12:01:44Z] roll=73 line 45/73 — Clear eyes, full hearts, can't lose.
+[2026-12-02 12:01:44Z] roll=73 line 46/73 — Get to the chopper!
+[2026-12-02 12:01:44Z] roll=73 line 47/73 — How you doin'?
