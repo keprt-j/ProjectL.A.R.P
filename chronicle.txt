@@ -3664,3 +3664,5 @@ and our sacred Honor.
 [2026-12-02 12:01:44Z] roll=73 line 29/73 — You talking to me?
 [2026-12-02 12:01:44Z] roll=73 line 30/73 — Stay awhile and listen.
 [2026-12-02 12:01:44Z] roll=73 line 31/73 — You died.
+[2026-12-02 12:01:44Z] roll=73 line 32/73 — I'll get you, my pretty, and your little dog too!
+[2026-12-02 12:01:44Z] roll=73 line 33/73 — Fear is the mind-killer.
