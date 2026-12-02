@@ -3650,3 +3650,5 @@ and our sacred Honor.
 [2026-12-02 12:01:44Z] roll=73 line 15/73 — After all, tomorrow is another day!
 [2026-12-02 12:01:44Z] roll=73 line 16/73 — I want to believe.
 [2026-12-02 12:01:44Z] roll=73 line 17/73 — Make it so.
+[2026-12-02 12:01:44Z] roll=73 line 18/73 — This is the way.
+[2026-12-02 12:01:44Z] roll=73 line 19/73 — Shaken, not stirred.
