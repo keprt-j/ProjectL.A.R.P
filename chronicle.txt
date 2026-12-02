@@ -3638,3 +3638,5 @@ and our sacred Honor.
 [2026-12-02 12:01:44Z] roll=73 line 3/73 — Clear eyes, full hearts, can't lose.
 [2026-12-02 12:01:44Z] roll=73 line 4/73 — Why so serious?
 [2026-12-02 12:01:44Z] roll=73 line 5/73 — Toto, I've a feeling we're not in Kansas anymore.
+[2026-12-02 12:01:44Z] roll=73 line 6/73 — Just keep swimming.
+[2026-12-02 12:01:44Z] roll=73 line 7/73 — One does not simply walk into Mordor.
