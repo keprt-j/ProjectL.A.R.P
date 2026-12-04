@@ -3735,3 +3735,5 @@ and our sacred Honor.
 [2026-12-04 21:43:01Z] roll=38 line 26/38 — Keep your friends close, but your enemies closer.
 [2026-12-04 21:43:01Z] roll=38 line 27/38 — Praise the Sun!
 [2026-12-04 21:43:01Z] roll=38 line 28/38 — Here's Johnny!
+[2026-12-04 21:43:01Z] roll=38 line 29/38 — Finish him!
+[2026-12-04 21:43:01Z] roll=38 line 30/38 — Finish him!
