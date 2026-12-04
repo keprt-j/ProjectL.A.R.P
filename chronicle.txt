@@ -3743,3 +3743,5 @@ and our sacred Honor.
 [2026-12-04 21:43:01Z] roll=38 line 34/38 — It's dangerous to go alone! Take this.
 [2026-12-04 21:43:01Z] roll=38 line 35/38 — I drink your milkshake!
 [2026-12-04 21:43:01Z] roll=38 line 36/38 — The cake is a lie.
+[2026-12-04 21:43:01Z] roll=38 line 37/38 — Show me the money!
+[2026-12-04 21:43:01Z] roll=38 line 38/38 — I'll have what she's having.
