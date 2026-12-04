@@ -3715,3 +3715,5 @@ and our sacred Honor.
 [2026-12-04 21:43:01Z] roll=38 line 6/38 — On Wednesdays we wear pink.
 [2026-12-04 21:43:01Z] roll=38 line 7/38 — Here's looking at you, kid.
 [2026-12-04 21:43:01Z] roll=38 line 8/38 — Just keep swimming.
+[2026-12-04 21:43:01Z] roll=38 line 9/38 — Shaken, not stirred.
+[2026-12-04 21:43:01Z] roll=38 line 10/38 — One does not simply walk into Mordor.
