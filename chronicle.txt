@@ -3739,3 +3739,5 @@ and our sacred Honor.
 [2026-12-04 21:43:01Z] roll=38 line 30/38 — Finish him!
 [2026-12-04 21:43:01Z] roll=38 line 31/38 — I see dead people.
 [2026-12-04 21:43:01Z] roll=38 line 32/38 — Clear eyes, full hearts, can't lose.
+[2026-12-04 21:43:01Z] roll=38 line 33/38 — The first rule of Fight Club is: you do not talk about Fight Club.
+[2026-12-04 21:43:01Z] roll=38 line 34/38 — It's dangerous to go alone! Take this.
