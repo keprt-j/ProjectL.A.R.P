@@ -3721,3 +3721,5 @@ and our sacred Honor.
 [2026-12-04 21:43:01Z] roll=38 line 12/38 — Why so serious?
 [2026-12-04 21:43:01Z] roll=38 line 13/38 — Just keep swimming.
 [2026-12-04 21:43:01Z] roll=38 line 14/38 — There's a snake in my boots!
+[2026-12-04 21:43:01Z] roll=38 line 15/38 — This is the way.
+[2026-12-04 21:43:01Z] roll=38 line 16/38 — Excelsior!
