@@ -3729,3 +3729,5 @@ and our sacred Honor.
 [2026-12-04 21:43:01Z] roll=38 line 20/38 — Make it so.
 [2026-12-04 21:43:01Z] roll=38 line 21/38 — I feel the need—the need for speed!
 [2026-12-04 21:43:01Z] roll=38 line 22/38 — Say hello to my little friend!
+[2026-12-04 21:43:01Z] roll=38 line 23/38 — The first rule of Fight Club is: you do not talk about Fight Club.
+[2026-12-04 21:43:01Z] roll=38 line 24/38 — Pay no attention to that man behind the curtain.
