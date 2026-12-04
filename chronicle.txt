@@ -3713,3 +3713,5 @@ and our sacred Honor.
 [2026-12-04 21:43:01Z] roll=38 line 4/38 — Not all those who wander are lost.
 [2026-12-04 21:43:01Z] roll=38 line 5/38 — I'll have what she's having.
 [2026-12-04 21:43:01Z] roll=38 line 6/38 — On Wednesdays we wear pink.
+[2026-12-04 21:43:01Z] roll=38 line 7/38 — Here's looking at you, kid.
+[2026-12-04 21:43:01Z] roll=38 line 8/38 — Just keep swimming.
