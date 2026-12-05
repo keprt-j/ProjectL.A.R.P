@@ -3764,3 +3764,5 @@ and our sacred Honor.
 [2026-12-05 21:37:21Z] roll=31 line 17/31 — Resistance is futile.
 [2026-12-05 21:37:21Z] roll=31 line 18/31 — My precious.
 [2026-12-05 21:37:21Z] roll=31 line 19/31 — How you doin'?
+[2026-12-05 21:37:21Z] roll=31 line 20/31 — May the Force be with you.
+[2026-12-05 21:37:21Z] roll=31 line 21/31 — It's a-me, Mario!
