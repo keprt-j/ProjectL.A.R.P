@@ -3745,3 +3745,6 @@ and our sacred Honor.
 [2026-12-04 21:43:01Z] roll=38 line 36/38 — The cake is a lie.
 [2026-12-04 21:43:01Z] roll=38 line 37/38 — Show me the money!
 [2026-12-04 21:43:01Z] roll=38 line 38/38 — I'll have what she's having.
+[2026-12-05 21:37:21Z] roll=31 line 1/31 — Engage.
+[2026-12-05 21:37:21Z] roll=31 line 2/31 — Toto, I've a feeling we're not in Kansas anymore.
+[2026-12-05 21:37:21Z] roll=31 line 3/31 — On Wednesdays we wear pink.
