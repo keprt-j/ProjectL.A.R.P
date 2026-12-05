@@ -3748,3 +3748,5 @@ and our sacred Honor.
 [2026-12-05 21:37:21Z] roll=31 line 1/31 — Engage.
 [2026-12-05 21:37:21Z] roll=31 line 2/31 — Toto, I've a feeling we're not in Kansas anymore.
 [2026-12-05 21:37:21Z] roll=31 line 3/31 — On Wednesdays we wear pink.
+[2026-12-05 21:37:21Z] roll=31 line 4/31 — The spice must flow.
+[2026-12-05 21:37:21Z] roll=31 line 5/31 — I can do this all day.
