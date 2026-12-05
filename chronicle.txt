@@ -3760,3 +3760,5 @@ and our sacred Honor.
 [2026-12-05 21:37:21Z] roll=31 line 13/31 — Resistance is futile.
 [2026-12-05 21:37:21Z] roll=31 line 14/31 — I am Iron Man.
 [2026-12-05 21:37:21Z] roll=31 line 15/31 — We rob banks.
+[2026-12-05 21:37:21Z] roll=31 line 16/31 — A man chooses. A slave obeys.
+[2026-12-05 21:37:21Z] roll=31 line 17/31 — Resistance is futile.
