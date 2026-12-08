@@ -3786,3 +3786,5 @@ and our sacred Honor.
 [2026-12-08 03:14:29Z] roll=17 line 7/17 — My precious.
 [2026-12-08 03:14:29Z] roll=17 line 8/17 — I'm the king of the world!
 [2026-12-08 03:14:29Z] roll=17 line 9/17 — On Wednesdays we wear pink.
+[2026-12-08 03:14:29Z] roll=17 line 10/17 — Valar morghulis.
+[2026-12-08 03:14:29Z] roll=17 line 11/17 — To boldly go where no one has gone before.
