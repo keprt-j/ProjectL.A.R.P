@@ -3788,3 +3788,5 @@ and our sacred Honor.
 [2026-12-08 03:14:29Z] roll=17 line 9/17 — On Wednesdays we wear pink.
 [2026-12-08 03:14:29Z] roll=17 line 10/17 — Valar morghulis.
 [2026-12-08 03:14:29Z] roll=17 line 11/17 — To boldly go where no one has gone before.
+[2026-12-08 03:14:29Z] roll=17 line 12/17 — It's dangerous to go alone! Take this.
+[2026-12-08 03:14:29Z] roll=17 line 13/17 — With great power comes great responsibility.
