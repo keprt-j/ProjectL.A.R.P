@@ -3782,3 +3782,5 @@ and our sacred Honor.
 [2026-12-08 03:14:29Z] roll=17 line 3/17 — Why so serious?
 [2026-12-08 03:14:29Z] roll=17 line 4/17 — I drink and I know things.
 [2026-12-08 03:14:29Z] roll=17 line 5/17 — There's no place like home.
+[2026-12-08 03:14:29Z] roll=17 line 6/17 — It's a-me, Mario!
+[2026-12-08 03:14:29Z] roll=17 line 7/17 — My precious.
