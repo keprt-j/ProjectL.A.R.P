@@ -3792,3 +3792,5 @@ and our sacred Honor.
 [2026-12-08 03:14:29Z] roll=17 line 13/17 — With great power comes great responsibility.
 [2026-12-08 03:14:29Z] roll=17 line 14/17 — With great power comes great responsibility.
 [2026-12-08 03:14:29Z] roll=17 line 15/17 — Hadouken!
+[2026-12-08 03:14:29Z] roll=17 line 16/17 — Let us go on and take the adventure that shall fall to us.
+[2026-12-08 03:14:29Z] roll=17 line 17/17 — Keep your friends close, but your enemies closer.
