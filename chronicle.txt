@@ -3790,3 +3790,5 @@ and our sacred Honor.
 [2026-12-08 03:14:29Z] roll=17 line 11/17 — To boldly go where no one has gone before.
 [2026-12-08 03:14:29Z] roll=17 line 12/17 — It's dangerous to go alone! Take this.
 [2026-12-08 03:14:29Z] roll=17 line 13/17 — With great power comes great responsibility.
+[2026-12-08 03:14:29Z] roll=17 line 14/17 — With great power comes great responsibility.
+[2026-12-08 03:14:29Z] roll=17 line 15/17 — Hadouken!
