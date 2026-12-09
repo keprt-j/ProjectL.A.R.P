@@ -3831,3 +3831,5 @@ and our sacred Honor.
 [2026-12-09 00:24:27Z] roll=73 line 35/73 — You can't handle the truth!
 [2026-12-09 00:24:27Z] roll=73 line 36/73 — We were on a break!
 [2026-12-09 00:24:27Z] roll=73 line 37/73 — Just keep swimming.
+[2026-12-09 00:24:27Z] roll=73 line 38/73 — Roads? Where we're going, we don't need roads.
+[2026-12-09 00:24:27Z] roll=73 line 39/73 — I drink your milkshake!
