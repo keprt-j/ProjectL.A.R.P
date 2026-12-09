@@ -3817,3 +3817,5 @@ and our sacred Honor.
 [2026-12-09 00:24:27Z] roll=73 line 21/73 — Pay no attention to that man behind the curtain.
 [2026-12-09 00:24:27Z] roll=73 line 22/73 — I used to be an adventurer like you. Then I took an arrow in the knee.
 [2026-12-09 00:24:27Z] roll=73 line 23/73 — Engage.
+[2026-12-09 00:24:27Z] roll=73 line 24/73 — All that is gold does not glitter.
+[2026-12-09 00:24:27Z] roll=73 line 25/73 — I'll get you, my pretty, and your little dog too!
