@@ -3827,3 +3827,5 @@ and our sacred Honor.
 [2026-12-09 00:24:27Z] roll=73 line 31/73 — Carpe diem. Seize the day.
 [2026-12-09 00:24:27Z] roll=73 line 32/73 — I'll get you, my pretty, and your little dog too!
 [2026-12-09 00:24:27Z] roll=73 line 33/73 — Excelsior!
+[2026-12-09 00:24:27Z] roll=73 line 34/73 — That'll do, pig. That'll do.
+[2026-12-09 00:24:27Z] roll=73 line 35/73 — You can't handle the truth!
