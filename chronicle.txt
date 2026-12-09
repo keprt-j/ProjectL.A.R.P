@@ -3859,3 +3859,5 @@ and our sacred Honor.
 [2026-12-09 00:24:27Z] roll=73 line 63/73 — I'm the king of the world!
 [2026-12-09 00:24:27Z] roll=73 line 64/73 — So it goes.
 [2026-12-09 00:24:27Z] roll=73 line 65/73 — Hadouken!
+[2026-12-09 00:24:27Z] roll=73 line 66/73 — Excelsior!
+[2026-12-09 00:24:27Z] roll=73 line 67/73 — The first rule of Fight Club is: you do not talk about Fight Club.
