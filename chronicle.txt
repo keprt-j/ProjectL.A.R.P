@@ -3825,3 +3825,5 @@ and our sacred Honor.
 [2026-12-09 00:24:27Z] roll=73 line 29/73 — The cake is a lie.
 [2026-12-09 00:24:27Z] roll=73 line 30/73 — Engage.
 [2026-12-09 00:24:27Z] roll=73 line 31/73 — Carpe diem. Seize the day.
+[2026-12-09 00:24:27Z] roll=73 line 32/73 — I'll get you, my pretty, and your little dog too!
+[2026-12-09 00:24:27Z] roll=73 line 33/73 — Excelsior!
