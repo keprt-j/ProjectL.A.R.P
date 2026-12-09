@@ -3811,3 +3811,5 @@ and our sacred Honor.
 [2026-12-09 00:24:27Z] roll=73 line 15/73 — Live long and prosper.
 [2026-12-09 00:24:27Z] roll=73 line 16/73 — I'm the king of the world!
 [2026-12-09 00:24:27Z] roll=73 line 17/73 — A man chooses. A slave obeys.
+[2026-12-09 00:24:27Z] roll=73 line 18/73 — We didn't know we were making memories, we just knew we were having fun.
+[2026-12-09 00:24:27Z] roll=73 line 19/73 — That is so fetch.
