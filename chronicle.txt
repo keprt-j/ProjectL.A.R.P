@@ -3813,3 +3813,5 @@ and our sacred Honor.
 [2026-12-09 00:24:27Z] roll=73 line 17/73 — A man chooses. A slave obeys.
 [2026-12-09 00:24:27Z] roll=73 line 18/73 — We didn't know we were making memories, we just knew we were having fun.
 [2026-12-09 00:24:27Z] roll=73 line 19/73 — That is so fetch.
+[2026-12-09 00:24:27Z] roll=73 line 20/73 — There's a snake in my boots!
+[2026-12-09 00:24:27Z] roll=73 line 21/73 — Pay no attention to that man behind the curtain.
