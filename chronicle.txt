@@ -3865,3 +3865,5 @@ and our sacred Honor.
 [2026-12-09 00:24:27Z] roll=73 line 69/73 — This is the way.
 [2026-12-09 00:24:27Z] roll=73 line 70/73 — Go ahead, make my day.
 [2026-12-09 00:24:27Z] roll=73 line 71/73 — Houston, we have a problem.
+[2026-12-09 00:24:27Z] roll=73 line 72/73 — Stay awhile and listen.
+[2026-12-09 00:24:27Z] roll=73 line 73/73 — Here's Johnny!
