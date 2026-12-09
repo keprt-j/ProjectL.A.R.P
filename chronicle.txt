@@ -3809,3 +3809,5 @@ and our sacred Honor.
 [2026-12-09 00:24:27Z] roll=73 line 13/73 — Praise the Sun!
 [2026-12-09 00:24:27Z] roll=73 line 14/73 — Go ahead, make my day.
 [2026-12-09 00:24:27Z] roll=73 line 15/73 — Live long and prosper.
+[2026-12-09 00:24:27Z] roll=73 line 16/73 — I'm the king of the world!
+[2026-12-09 00:24:27Z] roll=73 line 17/73 — A man chooses. A slave obeys.
