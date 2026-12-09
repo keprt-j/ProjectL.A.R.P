@@ -3849,3 +3849,5 @@ and our sacred Honor.
 [2026-12-09 00:24:27Z] roll=73 line 53/73 — You talking to me?
 [2026-12-09 00:24:27Z] roll=73 line 54/73 — I'll get you, my pretty, and your little dog too!
 [2026-12-09 00:24:27Z] roll=73 line 55/73 — Shaken, not stirred.
+[2026-12-09 00:24:27Z] roll=73 line 56/73 — I see dead people.
+[2026-12-09 00:24:27Z] roll=73 line 57/73 — Roads? Where we're going, we don't need roads.
