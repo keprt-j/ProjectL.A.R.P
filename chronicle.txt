@@ -3821,3 +3821,5 @@ and our sacred Honor.
 [2026-12-09 00:24:27Z] roll=73 line 25/73 — I'll get you, my pretty, and your little dog too!
 [2026-12-09 00:24:27Z] roll=73 line 26/73 — Hakuna Matata.
 [2026-12-09 00:24:27Z] roll=73 line 27/73 — I'll be back.
+[2026-12-09 00:24:27Z] roll=73 line 28/73 — To infinity and beyond!
+[2026-12-09 00:24:27Z] roll=73 line 29/73 — The cake is a lie.
