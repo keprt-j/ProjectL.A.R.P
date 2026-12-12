@@ -3871,3 +3871,5 @@ and our sacred Honor.
 [2026-12-11 06:51:03Z] roll=91 line 1/1 — To infinity and beyond!
 [2026-12-12 06:49:12Z] roll=46 line 1/46 — Pay no attention to that man behind the curtain.
 [2026-12-12 06:49:12Z] roll=46 line 2/46 — Get to the chopper!
+[2026-12-12 06:49:12Z] roll=46 line 3/46 — Excelsior!
+[2026-12-12 06:49:12Z] roll=46 line 4/46 — Valar morghulis.
