@@ -3895,3 +3895,5 @@ and our sacred Honor.
 [2026-12-12 06:49:12Z] roll=46 line 24/46 — Resistance is futile.
 [2026-12-12 06:49:12Z] roll=46 line 25/46 — Carpe diem. Seize the day.
 [2026-12-12 06:49:12Z] roll=46 line 26/46 — Shaken, not stirred.
+[2026-12-12 06:49:12Z] roll=46 line 27/46 — Keep your friends close, but your enemies closer.
+[2026-12-12 06:49:12Z] roll=46 line 28/46 — Engage.
