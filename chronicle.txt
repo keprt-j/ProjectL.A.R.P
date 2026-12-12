@@ -3875,3 +3875,5 @@ and our sacred Honor.
 [2026-12-12 06:49:12Z] roll=46 line 4/46 — Valar morghulis.
 [2026-12-12 06:49:12Z] roll=46 line 5/46 — You can't handle the truth!
 [2026-12-12 06:49:12Z] roll=46 line 6/46 — Pay no attention to that man behind the curtain.
+[2026-12-12 06:49:12Z] roll=46 line 7/46 — I solemnly swear that I am up to no good.
+[2026-12-12 06:49:12Z] roll=46 line 8/46 — Carpe diem. Seize the day.
