@@ -3901,3 +3901,5 @@ and our sacred Honor.
 [2026-12-12 06:49:12Z] roll=46 line 30/46 — This is the way.
 [2026-12-12 06:49:12Z] roll=46 line 31/46 — Avengers, assemble!
 [2026-12-12 06:49:12Z] roll=46 line 32/46 — Fear is the mind-killer.
+[2026-12-12 06:49:12Z] roll=46 line 33/46 — Nobody puts Baby in a corner.
+[2026-12-12 06:49:12Z] roll=46 line 34/46 — That is so fetch.
