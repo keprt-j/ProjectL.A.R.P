@@ -3881,3 +3881,5 @@ and our sacred Honor.
 [2026-12-12 06:49:12Z] roll=46 line 10/46 — Bazinga!
 [2026-12-12 06:49:12Z] roll=46 line 11/46 — In a hole in the ground there lived a hobbit.
 [2026-12-12 06:49:12Z] roll=46 line 12/46 — To boldly go where no one has gone before.
+[2026-12-12 06:49:12Z] roll=46 line 13/46 — It's dangerous to go alone! Take this.
+[2026-12-12 06:49:12Z] roll=46 line 14/46 — Just keep swimming.
