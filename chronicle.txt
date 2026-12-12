@@ -3897,3 +3897,5 @@ and our sacred Honor.
 [2026-12-12 06:49:12Z] roll=46 line 26/46 — Shaken, not stirred.
 [2026-12-12 06:49:12Z] roll=46 line 27/46 — Keep your friends close, but your enemies closer.
 [2026-12-12 06:49:12Z] roll=46 line 28/46 — Engage.
+[2026-12-12 06:49:12Z] roll=46 line 29/46 — You're gonna need a bigger boat.
+[2026-12-12 06:49:12Z] roll=46 line 30/46 — This is the way.
