@@ -3889,3 +3889,5 @@ and our sacred Honor.
 [2026-12-12 06:49:12Z] roll=46 line 18/46 — Elementary, my dear Watson.
 [2026-12-12 06:49:12Z] roll=46 line 19/46 — The truth is out there.
 [2026-12-12 06:49:12Z] roll=46 line 20/46 — You're gonna need a bigger boat.
+[2026-12-12 06:49:12Z] roll=46 line 21/46 — I want to believe.
+[2026-12-12 06:49:12Z] roll=46 line 22/46 — I'll get you, my pretty, and your little dog too!
