@@ -3873,3 +3873,5 @@ and our sacred Honor.
 [2026-12-12 06:49:12Z] roll=46 line 2/46 — Get to the chopper!
 [2026-12-12 06:49:12Z] roll=46 line 3/46 — Excelsior!
 [2026-12-12 06:49:12Z] roll=46 line 4/46 — Valar morghulis.
+[2026-12-12 06:49:12Z] roll=46 line 5/46 — You can't handle the truth!
+[2026-12-12 06:49:12Z] roll=46 line 6/46 — Pay no attention to that man behind the curtain.
