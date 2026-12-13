@@ -3977,3 +3977,5 @@ and our sacred Honor.
 [2026-12-13 05:24:58Z] roll=78 line 60/78 — Fear is the mind-killer.
 [2026-12-13 05:24:58Z] roll=78 line 61/78 — I'm the king of the world!
 [2026-12-13 05:24:58Z] roll=78 line 62/78 — You're gonna need a bigger boat.
+[2026-12-13 05:24:58Z] roll=78 line 63/78 — Snakes. Why did it have to be snakes?
+[2026-12-13 05:24:58Z] roll=78 line 64/78 — One does not simply walk into Mordor.
