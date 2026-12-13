@@ -3927,3 +3927,5 @@ and our sacred Honor.
 [2026-12-13 05:24:58Z] roll=78 line 10/78 — The name's Bond. James Bond.
 [2026-12-13 05:24:58Z] roll=78 line 11/78 — Hadouken!
 [2026-12-13 05:24:58Z] roll=78 line 12/78 — Finish him!
+[2026-12-13 05:24:58Z] roll=78 line 13/78 — You died.
+[2026-12-13 05:24:58Z] roll=78 line 14/78 — I feel the need—the need for speed!
