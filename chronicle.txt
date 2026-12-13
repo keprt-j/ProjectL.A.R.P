@@ -3957,3 +3957,5 @@ and our sacred Honor.
 [2026-12-13 05:24:58Z] roll=78 line 40/78 — It's dangerous to go alone! Take this.
 [2026-12-13 05:24:58Z] roll=78 line 41/78 — I'm the king of the world!
 [2026-12-13 05:24:58Z] roll=78 line 42/78 — A man chooses. A slave obeys.
+[2026-12-13 05:24:58Z] roll=78 line 43/78 — Let us go on and take the adventure that shall fall to us.
+[2026-12-13 05:24:58Z] roll=78 line 44/78 — Call me Ishmael.
