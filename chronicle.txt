@@ -3943,3 +3943,5 @@ and our sacred Honor.
 [2026-12-13 05:24:58Z] roll=78 line 26/78 — I see dead people.
 [2026-12-13 05:24:58Z] roll=78 line 27/78 — It's alive! It's alive!
 [2026-12-13 05:24:58Z] roll=78 line 28/78 — Resistance is futile.
+[2026-12-13 05:24:58Z] roll=78 line 29/78 — Live long and prosper.
+[2026-12-13 05:24:58Z] roll=78 line 30/78 — The truth is out there.
