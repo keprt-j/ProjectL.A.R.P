@@ -3925,3 +3925,5 @@ and our sacred Honor.
 [2026-12-13 05:24:58Z] roll=78 line 8/78 — Space: the final frontier.
 [2026-12-13 05:24:58Z] roll=78 line 9/78 — The name's Bond. James Bond.
 [2026-12-13 05:24:58Z] roll=78 line 10/78 — The name's Bond. James Bond.
+[2026-12-13 05:24:58Z] roll=78 line 11/78 — Hadouken!
+[2026-12-13 05:24:58Z] roll=78 line 12/78 — Finish him!
