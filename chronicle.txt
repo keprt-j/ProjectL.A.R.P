@@ -3919,3 +3919,5 @@ and our sacred Honor.
 [2026-12-13 05:24:58Z] roll=78 line 2/78 — You died.
 [2026-12-13 05:24:58Z] roll=78 line 3/78 — I am Iron Man.
 [2026-12-13 05:24:58Z] roll=78 line 4/78 — Resistance is futile.
+[2026-12-13 05:24:58Z] roll=78 line 5/78 — I used to be an adventurer like you. Then I took an arrow in the knee.
+[2026-12-13 05:24:58Z] roll=78 line 6/78 — I am your father.
