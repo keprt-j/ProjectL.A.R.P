@@ -3991,3 +3991,5 @@ and our sacred Honor.
 [2026-12-13 05:24:58Z] roll=78 line 74/78 — Resistance is futile.
 [2026-12-13 05:24:58Z] roll=78 line 75/78 — You died.
 [2026-12-13 05:24:58Z] roll=78 line 76/78 — All your base are belong to us.
+[2026-12-13 05:24:58Z] roll=78 line 77/78 — Great Scott!
+[2026-12-13 05:24:58Z] roll=78 line 78/78 — Fear is the mind-killer.
