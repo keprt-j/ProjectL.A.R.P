@@ -3937,3 +3937,5 @@ and our sacred Honor.
 [2026-12-13 05:24:58Z] roll=78 line 20/78 — Bazinga!
 [2026-12-13 05:24:58Z] roll=78 line 21/78 — I'll have what she's having.
 [2026-12-13 05:24:58Z] roll=78 line 22/78 — Not all those who wander are lost.
+[2026-12-13 05:24:58Z] roll=78 line 23/78 — I am the one who knocks.
+[2026-12-13 05:24:58Z] roll=78 line 24/78 — I am Iron Man.
