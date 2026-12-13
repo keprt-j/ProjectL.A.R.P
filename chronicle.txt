@@ -3973,3 +3973,5 @@ and our sacred Honor.
 [2026-12-13 05:24:58Z] roll=78 line 56/78 — Excelsior!
 [2026-12-13 05:24:58Z] roll=78 line 57/78 — I'll have what she's having.
 [2026-12-13 05:24:58Z] roll=78 line 58/78 — I'll be back.
+[2026-12-13 05:24:58Z] roll=78 line 59/78 — Why so serious?
+[2026-12-13 05:24:58Z] roll=78 line 60/78 — Fear is the mind-killer.
