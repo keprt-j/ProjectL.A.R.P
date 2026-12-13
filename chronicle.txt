@@ -3951,3 +3951,5 @@ and our sacred Honor.
 [2026-12-13 05:24:58Z] roll=78 line 34/78 — Do a barrel roll!
 [2026-12-13 05:24:58Z] roll=78 line 35/78 — I drink and I know things.
 [2026-12-13 05:24:58Z] roll=78 line 36/78 — Call me Ishmael.
+[2026-12-13 05:24:58Z] roll=78 line 37/78 — I'm going to make him an offer he can't refuse.
+[2026-12-13 05:24:58Z] roll=78 line 38/78 — The first rule of Fight Club is: you do not talk about Fight Club.
