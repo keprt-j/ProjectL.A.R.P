@@ -3917,3 +3917,5 @@ and our sacred Honor.
 [2026-12-12 06:49:12Z] roll=46 line 46/46 — Pay no attention to that man behind the curtain.
 [2026-12-13 05:24:58Z] roll=78 line 1/78 — After all, tomorrow is another day!
 [2026-12-13 05:24:58Z] roll=78 line 2/78 — You died.
+[2026-12-13 05:24:58Z] roll=78 line 3/78 — I am Iron Man.
+[2026-12-13 05:24:58Z] roll=78 line 4/78 — Resistance is futile.
