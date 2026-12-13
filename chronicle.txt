@@ -3945,3 +3945,5 @@ and our sacred Honor.
 [2026-12-13 05:24:58Z] roll=78 line 28/78 — Resistance is futile.
 [2026-12-13 05:24:58Z] roll=78 line 29/78 — Live long and prosper.
 [2026-12-13 05:24:58Z] roll=78 line 30/78 — The truth is out there.
+[2026-12-13 05:24:58Z] roll=78 line 31/78 — All that is gold does not glitter.
+[2026-12-13 05:24:58Z] roll=78 line 32/78 — Carpe diem. Seize the day.
