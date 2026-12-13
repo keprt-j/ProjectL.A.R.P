@@ -3955,3 +3955,5 @@ and our sacred Honor.
 [2026-12-13 05:24:58Z] roll=78 line 38/78 — The first rule of Fight Club is: you do not talk about Fight Club.
 [2026-12-13 05:24:58Z] roll=78 line 39/78 — Houston, we have a problem.
 [2026-12-13 05:24:58Z] roll=78 line 40/78 — It's dangerous to go alone! Take this.
+[2026-12-13 05:24:58Z] roll=78 line 41/78 — I'm the king of the world!
+[2026-12-13 05:24:58Z] roll=78 line 42/78 — A man chooses. A slave obeys.
