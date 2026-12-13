@@ -3941,3 +3941,5 @@ and our sacred Honor.
 [2026-12-13 05:24:58Z] roll=78 line 24/78 — I am Iron Man.
 [2026-12-13 05:24:58Z] roll=78 line 25/78 — Here's Johnny!
 [2026-12-13 05:24:58Z] roll=78 line 26/78 — I see dead people.
+[2026-12-13 05:24:58Z] roll=78 line 27/78 — It's alive! It's alive!
+[2026-12-13 05:24:58Z] roll=78 line 28/78 — Resistance is futile.
