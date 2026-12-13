@@ -3981,3 +3981,5 @@ and our sacred Honor.
 [2026-12-13 05:24:58Z] roll=78 line 64/78 — One does not simply walk into Mordor.
 [2026-12-13 05:24:58Z] roll=78 line 65/78 — Make it so.
 [2026-12-13 05:24:58Z] roll=78 line 66/78 — Fear is the mind-killer.
+[2026-12-13 05:24:58Z] roll=78 line 67/78 — We were on a break!
+[2026-12-13 05:24:58Z] roll=78 line 68/78 — Praise the Sun!
