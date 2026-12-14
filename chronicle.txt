@@ -4042,3 +4042,5 @@ and our sacred Honor.
 [2026-12-14 04:41:48Z] roll=65 line 47/65 — We didn't know we were making memories, we just knew we were having fun.
 [2026-12-14 04:41:48Z] roll=65 line 48/65 — Bazinga!
 [2026-12-14 04:41:48Z] roll=65 line 49/65 — Toto, I've a feeling we're not in Kansas anymore.
+[2026-12-14 04:41:48Z] roll=65 line 50/65 — I am the one who knocks.
+[2026-12-14 04:41:48Z] roll=65 line 51/65 — Here's Johnny!
