@@ -4010,3 +4010,5 @@ and our sacred Honor.
 [2026-12-14 04:41:48Z] roll=65 line 15/65 — Let us go on and take the adventure that shall fall to us.
 [2026-12-14 04:41:48Z] roll=65 line 16/65 — So it goes.
 [2026-12-14 04:41:48Z] roll=65 line 17/65 — Excelsior!
+[2026-12-14 04:41:48Z] roll=65 line 18/65 — Get to the chopper!
+[2026-12-14 04:41:48Z] roll=65 line 19/65 — I can do this all day.
