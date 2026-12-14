@@ -4056,3 +4056,5 @@ and our sacred Honor.
 [2026-12-14 04:41:48Z] roll=65 line 61/65 — That'll do, pig. That'll do.
 [2026-12-14 04:41:48Z] roll=65 line 62/65 — Excelsior!
 [2026-12-14 04:41:48Z] roll=65 line 63/65 — Make it so.
+[2026-12-14 04:41:48Z] roll=65 line 64/65 — Houston, we have a problem.
+[2026-12-14 04:41:48Z] roll=65 line 65/65 — You shall not pass!
