@@ -4024,3 +4024,5 @@ and our sacred Honor.
 [2026-12-14 04:41:48Z] roll=65 line 29/65 — The spice must flow.
 [2026-12-14 04:41:48Z] roll=65 line 30/65 — I see dead people.
 [2026-12-14 04:41:48Z] roll=65 line 31/65 — Winter is coming.
+[2026-12-14 04:41:48Z] roll=65 line 32/65 — You're gonna need a bigger boat.
+[2026-12-14 04:41:48Z] roll=65 line 33/65 — I drink and I know things.
