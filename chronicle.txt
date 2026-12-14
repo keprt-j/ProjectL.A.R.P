@@ -4020,3 +4020,5 @@ and our sacred Honor.
 [2026-12-14 04:41:48Z] roll=65 line 25/65 — The name's Bond. James Bond.
 [2026-12-14 04:41:48Z] roll=65 line 26/65 — I am the one who knocks.
 [2026-12-14 04:41:48Z] roll=65 line 27/65 — Make it so.
+[2026-12-14 04:41:48Z] roll=65 line 28/65 — That'll do, pig. That'll do.
+[2026-12-14 04:41:48Z] roll=65 line 29/65 — The spice must flow.
