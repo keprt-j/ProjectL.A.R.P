@@ -4018,3 +4018,5 @@ and our sacred Honor.
 [2026-12-14 04:41:48Z] roll=65 line 23/65 — My precious.
 [2026-12-14 04:41:48Z] roll=65 line 24/65 — Let us go on and take the adventure that shall fall to us.
 [2026-12-14 04:41:48Z] roll=65 line 25/65 — The name's Bond. James Bond.
+[2026-12-14 04:41:48Z] roll=65 line 26/65 — I am the one who knocks.
+[2026-12-14 04:41:48Z] roll=65 line 27/65 — Make it so.
