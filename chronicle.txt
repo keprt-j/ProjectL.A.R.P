@@ -4014,3 +4014,5 @@ and our sacred Honor.
 [2026-12-14 04:41:48Z] roll=65 line 19/65 — I can do this all day.
 [2026-12-14 04:41:48Z] roll=65 line 20/65 — Hakuna Matata.
 [2026-12-14 04:41:48Z] roll=65 line 21/65 — To boldly go where no one has gone before.
+[2026-12-14 04:41:48Z] roll=65 line 22/65 — All that is gold does not glitter.
+[2026-12-14 04:41:48Z] roll=65 line 23/65 — My precious.
