@@ -4026,3 +4026,5 @@ and our sacred Honor.
 [2026-12-14 04:41:48Z] roll=65 line 31/65 — Winter is coming.
 [2026-12-14 04:41:48Z] roll=65 line 32/65 — You're gonna need a bigger boat.
 [2026-12-14 04:41:48Z] roll=65 line 33/65 — I drink and I know things.
+[2026-12-14 04:41:48Z] roll=65 line 34/65 — We rob banks.
+[2026-12-14 04:41:48Z] roll=65 line 35/65 — Go ahead, make my day.
