@@ -4030,3 +4030,5 @@ and our sacred Honor.
 [2026-12-14 04:41:48Z] roll=65 line 35/65 — Go ahead, make my day.
 [2026-12-14 04:41:48Z] roll=65 line 36/65 — We rob banks.
 [2026-12-14 04:41:48Z] roll=65 line 37/65 — I'll have what she's having.
+[2026-12-14 04:41:48Z] roll=65 line 38/65 — Do a barrel roll!
+[2026-12-14 04:41:48Z] roll=65 line 39/65 — Finish him!
