@@ -4032,3 +4032,5 @@ and our sacred Honor.
 [2026-12-14 04:41:48Z] roll=65 line 37/65 — I'll have what she's having.
 [2026-12-14 04:41:48Z] roll=65 line 38/65 — Do a barrel roll!
 [2026-12-14 04:41:48Z] roll=65 line 39/65 — Finish him!
+[2026-12-14 04:41:48Z] roll=65 line 40/65 — I am Iron Man.
+[2026-12-14 04:41:48Z] roll=65 line 41/65 — One does not simply walk into Mordor.
