@@ -4052,3 +4052,5 @@ and our sacred Honor.
 [2026-12-14 04:41:48Z] roll=65 line 57/65 — All that is gold does not glitter.
 [2026-12-14 04:41:48Z] roll=65 line 58/65 — Make it so.
 [2026-12-14 04:41:48Z] roll=65 line 59/65 — You're gonna need a bigger boat.
+[2026-12-14 04:41:48Z] roll=65 line 60/65 — You can't handle the truth!
+[2026-12-14 04:41:48Z] roll=65 line 61/65 — That'll do, pig. That'll do.
