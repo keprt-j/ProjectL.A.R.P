@@ -4002,3 +4002,5 @@ and our sacred Honor.
 [2026-12-14 04:41:48Z] roll=65 line 7/65 — You died.
 [2026-12-14 04:41:48Z] roll=65 line 8/65 — That's what she said.
 [2026-12-14 04:41:48Z] roll=65 line 9/65 — Toto, I've a feeling we're not in Kansas anymore.
+[2026-12-14 04:41:48Z] roll=65 line 10/65 — Not all those who wander are lost.
+[2026-12-14 04:41:48Z] roll=65 line 11/65 — Life is like a box of chocolates.
