@@ -4038,3 +4038,5 @@ and our sacred Honor.
 [2026-12-14 04:41:48Z] roll=65 line 43/65 — Just keep swimming.
 [2026-12-14 04:41:48Z] roll=65 line 44/65 — Keep your friends close, but your enemies closer.
 [2026-12-14 04:41:48Z] roll=65 line 45/65 — It's a-me, Mario!
+[2026-12-14 04:41:48Z] roll=65 line 46/65 — Winter is coming.
+[2026-12-14 04:41:48Z] roll=65 line 47/65 — We didn't know we were making memories, we just knew we were having fun.
