@@ -4044,3 +4044,5 @@ and our sacred Honor.
 [2026-12-14 04:41:48Z] roll=65 line 49/65 — Toto, I've a feeling we're not in Kansas anymore.
 [2026-12-14 04:41:48Z] roll=65 line 50/65 — I am the one who knocks.
 [2026-12-14 04:41:48Z] roll=65 line 51/65 — Here's Johnny!
+[2026-12-14 04:41:48Z] roll=65 line 52/65 — Snakes. Why did it have to be snakes?
+[2026-12-14 04:41:48Z] roll=65 line 53/65 — Nobody puts Baby in a corner.
