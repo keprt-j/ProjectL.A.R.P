@@ -4036,3 +4036,5 @@ and our sacred Honor.
 [2026-12-14 04:41:48Z] roll=65 line 41/65 — One does not simply walk into Mordor.
 [2026-12-14 04:41:48Z] roll=65 line 42/65 — Go ahead, make my day.
 [2026-12-14 04:41:48Z] roll=65 line 43/65 — Just keep swimming.
+[2026-12-14 04:41:48Z] roll=65 line 44/65 — Keep your friends close, but your enemies closer.
+[2026-12-14 04:41:48Z] roll=65 line 45/65 — It's a-me, Mario!
