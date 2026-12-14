@@ -4000,3 +4000,5 @@ and our sacred Honor.
 [2026-12-14 04:41:48Z] roll=65 line 5/65 — Nobody puts Baby in a corner.
 [2026-12-14 04:41:48Z] roll=65 line 6/65 — May the Force be with you.
 [2026-12-14 04:41:48Z] roll=65 line 7/65 — You died.
+[2026-12-14 04:41:48Z] roll=65 line 8/65 — That's what she said.
+[2026-12-14 04:41:48Z] roll=65 line 9/65 — Toto, I've a feeling we're not in Kansas anymore.
