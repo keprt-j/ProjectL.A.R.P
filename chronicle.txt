@@ -4050,3 +4050,5 @@ and our sacred Honor.
 [2026-12-14 04:41:48Z] roll=65 line 55/65 — Resistance is futile.
 [2026-12-14 04:41:48Z] roll=65 line 56/65 — I'm going to make him an offer he can't refuse.
 [2026-12-14 04:41:48Z] roll=65 line 57/65 — All that is gold does not glitter.
+[2026-12-14 04:41:48Z] roll=65 line 58/65 — Make it so.
+[2026-12-14 04:41:48Z] roll=65 line 59/65 — You're gonna need a bigger boat.
