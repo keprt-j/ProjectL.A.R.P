@@ -4062,3 +4062,5 @@ and our sacred Honor.
 [2026-12-15 11:01:40Z] roll=26 line 2/26 — I'll have what she's having.
 [2026-12-15 11:01:40Z] roll=26 line 3/26 — We were on a break!
 [2026-12-15 11:01:40Z] roll=26 line 4/26 — Roads? Where we're going, we don't need roads.
+[2026-12-15 11:01:40Z] roll=26 line 5/26 — Space: the final frontier.
+[2026-12-15 11:01:40Z] roll=26 line 6/26 — To boldly go where no one has gone before.
