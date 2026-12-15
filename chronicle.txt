@@ -4082,3 +4082,5 @@ and our sacred Honor.
 [2026-12-15 11:01:40Z] roll=26 line 22/26 — You talking to me?
 [2026-12-15 11:01:40Z] roll=26 line 23/26 — I am the one who knocks.
 [2026-12-15 11:01:40Z] roll=26 line 24/26 — You talking to me?
+[2026-12-15 11:01:40Z] roll=26 line 25/26 — On Wednesdays we wear pink.
+[2026-12-15 11:01:40Z] roll=26 line 26/26 — To infinity and beyond!
