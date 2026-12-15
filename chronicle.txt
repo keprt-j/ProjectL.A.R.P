@@ -4078,3 +4078,5 @@ and our sacred Honor.
 [2026-12-15 11:01:40Z] roll=26 line 18/26 — Get to the chopper!
 [2026-12-15 11:01:40Z] roll=26 line 19/26 — So it goes.
 [2026-12-15 11:01:40Z] roll=26 line 20/26 — That's what she said.
+[2026-12-15 11:01:40Z] roll=26 line 21/26 — We didn't know we were making memories, we just knew we were having fun.
+[2026-12-15 11:01:40Z] roll=26 line 22/26 — You talking to me?
