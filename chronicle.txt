@@ -4066,3 +4066,5 @@ and our sacred Honor.
 [2026-12-15 11:01:40Z] roll=26 line 6/26 — To boldly go where no one has gone before.
 [2026-12-15 11:01:40Z] roll=26 line 7/26 — Go ahead, make my day.
 [2026-12-15 11:01:40Z] roll=26 line 8/26 — Bazinga!
+[2026-12-15 11:01:40Z] roll=26 line 9/26 — This is the way.
+[2026-12-15 11:01:40Z] roll=26 line 10/26 — I used to be an adventurer like you. Then I took an arrow in the knee.
