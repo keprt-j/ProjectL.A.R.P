@@ -4072,3 +4072,5 @@ and our sacred Honor.
 [2026-12-15 11:01:40Z] roll=26 line 12/26 — How you doin'?
 [2026-12-15 11:01:40Z] roll=26 line 13/26 — Let us go on and take the adventure that shall fall to us.
 [2026-12-15 11:01:40Z] roll=26 line 14/26 — I drink and I know things.
+[2026-12-15 11:01:40Z] roll=26 line 15/26 — The cake is a lie.
+[2026-12-15 11:01:40Z] roll=26 line 16/26 — After all, tomorrow is another day!
