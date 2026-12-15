@@ -4068,3 +4068,5 @@ and our sacred Honor.
 [2026-12-15 11:01:40Z] roll=26 line 8/26 — Bazinga!
 [2026-12-15 11:01:40Z] roll=26 line 9/26 — This is the way.
 [2026-12-15 11:01:40Z] roll=26 line 10/26 — I used to be an adventurer like you. Then I took an arrow in the knee.
+[2026-12-15 11:01:40Z] roll=26 line 11/26 — So it goes.
+[2026-12-15 11:01:40Z] roll=26 line 12/26 — How you doin'?
