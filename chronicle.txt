@@ -4060,3 +4060,5 @@ and our sacred Honor.
 [2026-12-14 04:41:48Z] roll=65 line 65/65 — You shall not pass!
 [2026-12-15 11:01:40Z] roll=26 line 1/26 — All that is gold does not glitter.
 [2026-12-15 11:01:40Z] roll=26 line 2/26 — I'll have what she's having.
+[2026-12-15 11:01:40Z] roll=26 line 3/26 — We were on a break!
+[2026-12-15 11:01:40Z] roll=26 line 4/26 — Roads? Where we're going, we don't need roads.
