@@ -4271,3 +4271,5 @@ and our sacred Honor.
 [2026-12-16 21:57:50Z] roll=39 line 29/39 — The truth is out there.
 [2026-12-16 21:57:50Z] roll=39 line 30/39 — I'm going to make him an offer he can't refuse.
 [2026-12-16 21:57:50Z] roll=39 line 31/39 — Live long and prosper.
+[2026-12-16 21:57:50Z] roll=39 line 32/39 — Avengers, assemble!
+[2026-12-16 21:57:50Z] roll=39 line 33/39 — Finish him!
