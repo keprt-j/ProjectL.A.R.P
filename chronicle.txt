@@ -4267,3 +4267,5 @@ and our sacred Honor.
 [2026-12-16 21:57:50Z] roll=39 line 25/39 — I'm the king of the world!
 [2026-12-16 21:57:50Z] roll=39 line 26/39 — Avengers, assemble!
 [2026-12-16 21:57:50Z] roll=39 line 27/39 — We were on a break!
+[2026-12-16 21:57:50Z] roll=39 line 28/39 — After all, tomorrow is another day!
+[2026-12-16 21:57:50Z] roll=39 line 29/39 — The truth is out there.
