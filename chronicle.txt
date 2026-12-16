@@ -4277,3 +4277,5 @@ and our sacred Honor.
 [2026-12-16 21:57:50Z] roll=39 line 35/39 — It's dangerous to go alone! Take this.
 [2026-12-16 21:57:50Z] roll=39 line 36/39 — Avengers, assemble!
 [2026-12-16 21:57:50Z] roll=39 line 37/39 — Valar morghulis.
+[2026-12-16 21:57:50Z] roll=39 line 38/39 — You talking to me?
+[2026-12-16 21:57:50Z] roll=39 line 39/39 — You talking to me?
