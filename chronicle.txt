@@ -4304,3 +4304,5 @@ and our sacred Honor.
 [2026-12-17 18:43:58Z] roll=31 line 23/31 — Winter is coming.
 [2026-12-17 18:43:58Z] roll=31 line 24/31 — It was the best of times, it was the worst of times.
 [2026-12-17 18:43:58Z] roll=31 line 25/31 — Hakuna Matata.
+[2026-12-17 18:43:58Z] roll=31 line 26/31 — Get to the chopper!
+[2026-12-17 18:43:58Z] roll=31 line 27/31 — Hadouken!
