@@ -4286,3 +4286,5 @@ and our sacred Honor.
 [2026-12-17 18:43:58Z] roll=31 line 5/31 — One does not simply walk into Mordor.
 [2026-12-17 18:43:58Z] roll=31 line 6/31 — Would you kindly?
 [2026-12-17 18:43:58Z] roll=31 line 7/31 — Get to the chopper!
+[2026-12-17 18:43:58Z] roll=31 line 8/31 — Winter is coming.
+[2026-12-17 18:43:58Z] roll=31 line 9/31 — Elementary, my dear Watson.
