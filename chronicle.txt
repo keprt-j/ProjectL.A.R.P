@@ -4300,3 +4300,5 @@ and our sacred Honor.
 [2026-12-17 18:43:58Z] roll=31 line 19/31 — I see dead people.
 [2026-12-17 18:43:58Z] roll=31 line 20/31 — Live long and prosper.
 [2026-12-17 18:43:58Z] roll=31 line 21/31 — We were on a break!
+[2026-12-17 18:43:58Z] roll=31 line 22/31 — With great power comes great responsibility.
+[2026-12-17 18:43:58Z] roll=31 line 23/31 — Winter is coming.
