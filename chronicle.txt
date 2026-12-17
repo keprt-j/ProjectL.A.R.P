@@ -4290,3 +4290,5 @@ and our sacred Honor.
 [2026-12-17 18:43:58Z] roll=31 line 9/31 — Elementary, my dear Watson.
 [2026-12-17 18:43:58Z] roll=31 line 10/31 — We didn't know we were making memories, we just knew we were having fun.
 [2026-12-17 18:43:58Z] roll=31 line 11/31 — Bazinga!
+[2026-12-17 18:43:58Z] roll=31 line 12/31 — You died.
+[2026-12-17 18:43:58Z] roll=31 line 13/31 — Great Scott!
