@@ -4308,3 +4308,5 @@ and our sacred Honor.
 [2026-12-17 18:43:58Z] roll=31 line 27/31 — Hadouken!
 [2026-12-17 18:43:58Z] roll=31 line 28/31 — How you doin'?
 [2026-12-17 18:43:58Z] roll=31 line 29/31 — Great Scott!
+[2026-12-17 18:43:58Z] roll=31 line 30/31 — This is the way.
+[2026-12-17 18:43:58Z] roll=31 line 31/31 — Elementary, my dear Watson.
