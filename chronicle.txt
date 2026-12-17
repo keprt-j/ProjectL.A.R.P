@@ -4306,3 +4306,5 @@ and our sacred Honor.
 [2026-12-17 18:43:58Z] roll=31 line 25/31 — Hakuna Matata.
 [2026-12-17 18:43:58Z] roll=31 line 26/31 — Get to the chopper!
 [2026-12-17 18:43:58Z] roll=31 line 27/31 — Hadouken!
+[2026-12-17 18:43:58Z] roll=31 line 28/31 — How you doin'?
+[2026-12-17 18:43:58Z] roll=31 line 29/31 — Great Scott!
