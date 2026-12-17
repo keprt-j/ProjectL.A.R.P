@@ -4292,3 +4292,5 @@ and our sacred Honor.
 [2026-12-17 18:43:58Z] roll=31 line 11/31 — Bazinga!
 [2026-12-17 18:43:58Z] roll=31 line 12/31 — You died.
 [2026-12-17 18:43:58Z] roll=31 line 13/31 — Great Scott!
+[2026-12-17 18:43:58Z] roll=31 line 14/31 — Here's Johnny!
+[2026-12-17 18:43:58Z] roll=31 line 15/31 — Snakes. Why did it have to be snakes?
