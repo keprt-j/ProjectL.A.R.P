@@ -4340,3 +4340,5 @@ and our sacred Honor.
 [2026-12-18 18:29:24Z] roll=42 line 28/42 — Say my name.
 [2026-12-18 18:29:24Z] roll=42 line 29/42 — Frankly, my dear, I don't give a damn.
 [2026-12-18 18:29:24Z] roll=42 line 30/42 — A man chooses. A slave obeys.
+[2026-12-18 18:29:24Z] roll=42 line 31/42 — You shall not pass!
+[2026-12-18 18:29:24Z] roll=42 line 32/42 — All your base are belong to us.
