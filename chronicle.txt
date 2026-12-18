@@ -4328,3 +4328,5 @@ and our sacred Honor.
 [2026-12-18 18:29:24Z] roll=42 line 16/42 — Here's Johnny!
 [2026-12-18 18:29:24Z] roll=42 line 17/42 — There's a snake in my boots!
 [2026-12-18 18:29:24Z] roll=42 line 18/42 — Shaken, not stirred.
+[2026-12-18 18:29:24Z] roll=42 line 19/42 — All that is gold does not glitter.
+[2026-12-18 18:29:24Z] roll=42 line 20/42 — Roads? Where we're going, we don't need roads.
