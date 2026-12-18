@@ -4348,3 +4348,5 @@ and our sacred Honor.
 [2026-12-18 18:29:24Z] roll=42 line 36/42 — Would you kindly?
 [2026-12-18 18:29:24Z] roll=42 line 37/42 — Houston, we have a problem.
 [2026-12-18 18:29:24Z] roll=42 line 38/42 — Hakuna Matata.
+[2026-12-18 18:29:24Z] roll=42 line 39/42 — A man chooses. A slave obeys.
+[2026-12-18 18:29:24Z] roll=42 line 40/42 — Shaken, not stirred.
