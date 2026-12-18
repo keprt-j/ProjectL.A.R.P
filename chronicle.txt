@@ -4322,3 +4322,5 @@ and our sacred Honor.
 [2026-12-18 18:29:24Z] roll=42 line 10/42 — Shaken, not stirred.
 [2026-12-18 18:29:24Z] roll=42 line 11/42 — You died.
 [2026-12-18 18:29:24Z] roll=42 line 12/42 — The first rule of Fight Club is: you do not talk about Fight Club.
+[2026-12-18 18:29:24Z] roll=42 line 13/42 — Do a barrel roll!
+[2026-12-18 18:29:24Z] roll=42 line 14/42 — There's a snake in my boots!
