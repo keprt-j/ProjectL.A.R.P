@@ -4338,3 +4338,5 @@ and our sacred Honor.
 [2026-12-18 18:29:24Z] roll=42 line 26/42 — On Wednesdays we wear pink.
 [2026-12-18 18:29:24Z] roll=42 line 27/42 — Hasta la vista, baby.
 [2026-12-18 18:29:24Z] roll=42 line 28/42 — Say my name.
+[2026-12-18 18:29:24Z] roll=42 line 29/42 — Frankly, my dear, I don't give a damn.
+[2026-12-18 18:29:24Z] roll=42 line 30/42 — A man chooses. A slave obeys.
