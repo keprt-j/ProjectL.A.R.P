@@ -4326,3 +4326,5 @@ and our sacred Honor.
 [2026-12-18 18:29:24Z] roll=42 line 14/42 — There's a snake in my boots!
 [2026-12-18 18:29:24Z] roll=42 line 15/42 — Just keep swimming.
 [2026-12-18 18:29:24Z] roll=42 line 16/42 — Here's Johnny!
+[2026-12-18 18:29:24Z] roll=42 line 17/42 — There's a snake in my boots!
+[2026-12-18 18:29:24Z] roll=42 line 18/42 — Shaken, not stirred.
