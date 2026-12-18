@@ -4336,3 +4336,5 @@ and our sacred Honor.
 [2026-12-18 18:29:24Z] roll=42 line 24/42 — That'll do, pig. That'll do.
 [2026-12-18 18:29:24Z] roll=42 line 25/42 — I am the one who knocks.
 [2026-12-18 18:29:24Z] roll=42 line 26/42 — On Wednesdays we wear pink.
+[2026-12-18 18:29:24Z] roll=42 line 27/42 — Hasta la vista, baby.
+[2026-12-18 18:29:24Z] roll=42 line 28/42 — Say my name.
