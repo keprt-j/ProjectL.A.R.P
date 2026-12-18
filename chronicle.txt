@@ -4342,3 +4342,5 @@ and our sacred Honor.
 [2026-12-18 18:29:24Z] roll=42 line 30/42 — A man chooses. A slave obeys.
 [2026-12-18 18:29:24Z] roll=42 line 31/42 — You shall not pass!
 [2026-12-18 18:29:24Z] roll=42 line 32/42 — All your base are belong to us.
+[2026-12-18 18:29:24Z] roll=42 line 33/42 — Roads? Where we're going, we don't need roads.
+[2026-12-18 18:29:24Z] roll=42 line 34/42 — Elementary, my dear Watson.
