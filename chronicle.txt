@@ -4312,3 +4312,5 @@ and our sacred Honor.
 [2026-12-17 18:43:58Z] roll=31 line 31/31 — Elementary, my dear Watson.
 [2026-12-18 18:29:24Z] roll=42 line 1/42 — Elementary, my dear Watson.
 [2026-12-18 18:29:24Z] roll=42 line 2/42 — I used to be an adventurer like you. Then I took an arrow in the knee.
+[2026-12-18 18:29:24Z] roll=42 line 3/42 — I am Iron Man.
+[2026-12-18 18:29:24Z] roll=42 line 4/42 — Winter is coming.
