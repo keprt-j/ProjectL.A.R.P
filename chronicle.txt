@@ -4355,3 +4355,5 @@ and our sacred Honor.
 [2026-12-19 17:57:29Z] roll=7 line 1/7 — I can do this all day.
 [2026-12-19 17:57:29Z] roll=7 line 2/7 — Houston, we have a problem.
 [2026-12-19 17:57:29Z] roll=7 line 3/7 — War. War never changes.
+[2026-12-19 17:57:29Z] roll=7 line 4/7 — Pay no attention to that man behind the curtain.
+[2026-12-19 17:57:29Z] roll=7 line 5/7 — Live long and prosper.
