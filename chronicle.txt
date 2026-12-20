@@ -4384,3 +4384,5 @@ and our sacred Honor.
 [2026-12-20 18:01:05Z] roll=65 line 23/65 — I'm going to make him an offer he can't refuse.
 [2026-12-20 18:01:05Z] roll=65 line 24/65 — You shall not pass!
 [2026-12-20 18:01:05Z] roll=65 line 25/65 — I'm the king of the world!
+[2026-12-20 18:01:05Z] roll=65 line 26/65 — It's a-me, Mario!
+[2026-12-20 18:01:05Z] roll=65 line 27/65 — Carpe diem. Seize the day.
