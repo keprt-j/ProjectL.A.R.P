@@ -4374,3 +4374,5 @@ and our sacred Honor.
 [2026-12-20 18:01:05Z] roll=65 line 13/65 — That's what she said.
 [2026-12-20 18:01:05Z] roll=65 line 14/65 — We didn't know we were making memories, we just knew we were having fun.
 [2026-12-20 18:01:05Z] roll=65 line 15/65 — Valar morghulis.
+[2026-12-20 18:01:05Z] roll=65 line 16/65 — That'll do, pig. That'll do.
+[2026-12-20 18:01:05Z] roll=65 line 17/65 — Say hello to my little friend!
