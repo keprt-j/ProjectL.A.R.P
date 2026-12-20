@@ -4390,3 +4390,5 @@ and our sacred Honor.
 [2026-12-20 18:01:05Z] roll=65 line 29/65 — Nothing is true, everything is permitted.
 [2026-12-20 18:01:05Z] roll=65 line 30/65 — Nobody puts Baby in a corner.
 [2026-12-20 18:01:05Z] roll=65 line 31/65 — We were on a break!
+[2026-12-20 18:01:05Z] roll=65 line 32/65 — We were on a break!
+[2026-12-20 18:01:05Z] roll=65 line 33/65 — All that is gold does not glitter.
