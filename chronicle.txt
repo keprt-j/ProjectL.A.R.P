@@ -4362,3 +4362,5 @@ and our sacred Honor.
 [2026-12-20 18:01:05Z] roll=65 line 1/65 — Great Scott!
 [2026-12-20 18:01:05Z] roll=65 line 2/65 — We rob banks.
 [2026-12-20 18:01:05Z] roll=65 line 3/65 — Clear eyes, full hearts, can't lose.
+[2026-12-20 18:01:05Z] roll=65 line 4/65 — I feel the need—the need for speed!
+[2026-12-20 18:01:05Z] roll=65 line 5/65 — One does not simply walk into Mordor.
