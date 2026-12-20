@@ -4392,3 +4392,5 @@ and our sacred Honor.
 [2026-12-20 18:01:05Z] roll=65 line 31/65 — We were on a break!
 [2026-12-20 18:01:05Z] roll=65 line 32/65 — We were on a break!
 [2026-12-20 18:01:05Z] roll=65 line 33/65 — All that is gold does not glitter.
+[2026-12-20 18:01:05Z] roll=65 line 34/65 — My precious.
+[2026-12-20 18:01:05Z] roll=65 line 35/65 — Snakes. Why did it have to be snakes?
