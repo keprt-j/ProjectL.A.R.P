@@ -4394,3 +4394,5 @@ and our sacred Honor.
 [2026-12-20 18:01:05Z] roll=65 line 33/65 — All that is gold does not glitter.
 [2026-12-20 18:01:05Z] roll=65 line 34/65 — My precious.
 [2026-12-20 18:01:05Z] roll=65 line 35/65 — Snakes. Why did it have to be snakes?
+[2026-12-20 18:01:05Z] roll=65 line 36/65 — Hadouken!
+[2026-12-20 18:01:05Z] roll=65 line 37/65 — One does not simply walk into Mordor.
