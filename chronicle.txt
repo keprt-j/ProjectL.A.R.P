@@ -4406,3 +4406,5 @@ and our sacred Honor.
 [2026-12-20 18:01:05Z] roll=65 line 45/65 — How you doin'?
 [2026-12-20 18:01:05Z] roll=65 line 46/65 — The name's Bond. James Bond.
 [2026-12-20 18:01:05Z] roll=65 line 47/65 — Here's Johnny!
+[2026-12-20 18:01:05Z] roll=65 line 48/65 — I used to be an adventurer like you. Then I took an arrow in the knee.
+[2026-12-20 18:01:05Z] roll=65 line 49/65 — Make it so.
