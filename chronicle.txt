@@ -4368,3 +4368,5 @@ and our sacred Honor.
 [2026-12-20 18:01:05Z] roll=65 line 7/65 — We didn't know we were making memories, we just knew we were having fun.
 [2026-12-20 18:01:05Z] roll=65 line 8/65 — Call me Ishmael.
 [2026-12-20 18:01:05Z] roll=65 line 9/65 — Just keep swimming.
+[2026-12-20 18:01:05Z] roll=65 line 10/65 — Resistance is futile.
+[2026-12-20 18:01:05Z] roll=65 line 11/65 — Pay no attention to that man behind the curtain.
