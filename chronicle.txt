@@ -4396,3 +4396,5 @@ and our sacred Honor.
 [2026-12-20 18:01:05Z] roll=65 line 35/65 — Snakes. Why did it have to be snakes?
 [2026-12-20 18:01:05Z] roll=65 line 36/65 — Hadouken!
 [2026-12-20 18:01:05Z] roll=65 line 37/65 — One does not simply walk into Mordor.
+[2026-12-20 18:01:05Z] roll=65 line 38/65 — A man chooses. A slave obeys.
+[2026-12-20 18:01:05Z] roll=65 line 39/65 — Say hello to my little friend!
