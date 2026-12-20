@@ -4386,3 +4386,5 @@ and our sacred Honor.
 [2026-12-20 18:01:05Z] roll=65 line 25/65 — I'm the king of the world!
 [2026-12-20 18:01:05Z] roll=65 line 26/65 — It's a-me, Mario!
 [2026-12-20 18:01:05Z] roll=65 line 27/65 — Carpe diem. Seize the day.
+[2026-12-20 18:01:05Z] roll=65 line 28/65 — Hasta la vista, baby.
+[2026-12-20 18:01:05Z] roll=65 line 29/65 — Nothing is true, everything is permitted.
