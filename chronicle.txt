@@ -4372,3 +4372,5 @@ and our sacred Honor.
 [2026-12-20 18:01:05Z] roll=65 line 11/65 — Pay no attention to that man behind the curtain.
 [2026-12-20 18:01:05Z] roll=65 line 12/65 — The truth is out there.
 [2026-12-20 18:01:05Z] roll=65 line 13/65 — That's what she said.
+[2026-12-20 18:01:05Z] roll=65 line 14/65 — We didn't know we were making memories, we just knew we were having fun.
+[2026-12-20 18:01:05Z] roll=65 line 15/65 — Valar morghulis.
