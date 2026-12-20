@@ -4422,3 +4422,5 @@ and our sacred Honor.
 [2026-12-20 18:01:05Z] roll=65 line 61/65 — I'll get you, my pretty, and your little dog too!
 [2026-12-20 18:01:05Z] roll=65 line 62/65 — I'm the king of the world!
 [2026-12-20 18:01:05Z] roll=65 line 63/65 — Snakes. Why did it have to be snakes?
+[2026-12-20 18:01:05Z] roll=65 line 64/65 — Avengers, assemble!
+[2026-12-20 18:01:05Z] roll=65 line 65/65 — Carpe diem. Seize the day.
