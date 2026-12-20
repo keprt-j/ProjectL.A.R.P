@@ -4418,3 +4418,5 @@ and our sacred Honor.
 [2026-12-20 18:01:05Z] roll=65 line 57/65 — Bazinga!
 [2026-12-20 18:01:05Z] roll=65 line 58/65 — How you doin'?
 [2026-12-20 18:01:05Z] roll=65 line 59/65 — The spice must flow.
+[2026-12-20 18:01:05Z] roll=65 line 60/65 — Elementary, my dear Watson.
+[2026-12-20 18:01:05Z] roll=65 line 61/65 — I'll get you, my pretty, and your little dog too!
