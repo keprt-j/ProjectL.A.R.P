@@ -4408,3 +4408,5 @@ and our sacred Honor.
 [2026-12-20 18:01:05Z] roll=65 line 47/65 — Here's Johnny!
 [2026-12-20 18:01:05Z] roll=65 line 48/65 — I used to be an adventurer like you. Then I took an arrow in the knee.
 [2026-12-20 18:01:05Z] roll=65 line 49/65 — Make it so.
+[2026-12-20 18:01:05Z] roll=65 line 50/65 — Life is like a box of chocolates.
+[2026-12-20 18:01:05Z] roll=65 line 51/65 — I can do this all day.
