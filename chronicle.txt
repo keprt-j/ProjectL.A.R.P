@@ -4427,3 +4427,5 @@ and our sacred Honor.
 [2026-12-21 21:52:51Z] roll=96 line 1/1 — Engage.
 [2026-12-22 20:04:29Z] roll=22 line 1/22 — I am your father.
 [2026-12-22 20:04:29Z] roll=22 line 2/22 — I am the one who knocks.
+[2026-12-22 20:04:29Z] roll=22 line 3/22 — Stay awhile and listen.
+[2026-12-22 20:04:29Z] roll=22 line 4/22 — Hadouken!
