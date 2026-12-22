@@ -4439,3 +4439,5 @@ and our sacred Honor.
 [2026-12-22 20:04:29Z] roll=22 line 12/22 — We didn't know we were making memories, we just knew we were having fun.
 [2026-12-22 20:04:29Z] roll=22 line 13/22 — The spice must flow.
 [2026-12-22 20:04:29Z] roll=22 line 14/22 — That'll do, pig. That'll do.
+[2026-12-22 20:04:29Z] roll=22 line 15/22 — I see dead people.
+[2026-12-22 20:04:29Z] roll=22 line 16/22 — Hasta la vista, baby.
