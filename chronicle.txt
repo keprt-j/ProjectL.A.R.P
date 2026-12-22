@@ -4431,3 +4431,5 @@ and our sacred Honor.
 [2026-12-22 20:04:29Z] roll=22 line 4/22 — Hadouken!
 [2026-12-22 20:04:29Z] roll=22 line 5/22 — Show me the money!
 [2026-12-22 20:04:29Z] roll=22 line 6/22 — Call me Ishmael.
+[2026-12-22 20:04:29Z] roll=22 line 7/22 — That's what she said.
+[2026-12-22 20:04:29Z] roll=22 line 8/22 — Resistance is futile.
