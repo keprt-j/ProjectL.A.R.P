@@ -4450,3 +4450,5 @@ and our sacred Honor.
 [2026-12-23 19:43:54Z] roll=75 line 1/75 — I drink and I know things.
 [2026-12-23 19:43:54Z] roll=75 line 2/75 — That's what she said.
 [2026-12-23 19:43:54Z] roll=75 line 3/75 — Do or do not. There is no try.
+[2026-12-23 19:43:54Z] roll=75 line 4/75 — So it goes.
+[2026-12-23 19:43:54Z] roll=75 line 5/75 — Show me the money!
