@@ -4512,3 +4512,5 @@ and our sacred Honor.
 [2026-12-23 19:43:54Z] roll=75 line 63/75 — I can do this all day.
 [2026-12-23 19:43:54Z] roll=75 line 64/75 — Fear is the mind-killer.
 [2026-12-23 19:43:54Z] roll=75 line 65/75 — I drink your milkshake!
+[2026-12-23 19:43:54Z] roll=75 line 66/75 — Here's Johnny!
+[2026-12-23 19:43:54Z] roll=75 line 67/75 — I drink your milkshake!
