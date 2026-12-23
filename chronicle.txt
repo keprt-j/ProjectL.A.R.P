@@ -4514,3 +4514,5 @@ and our sacred Honor.
 [2026-12-23 19:43:54Z] roll=75 line 65/75 — I drink your milkshake!
 [2026-12-23 19:43:54Z] roll=75 line 66/75 — Here's Johnny!
 [2026-12-23 19:43:54Z] roll=75 line 67/75 — I drink your milkshake!
+[2026-12-23 19:43:54Z] roll=75 line 68/75 — Avengers, assemble!
+[2026-12-23 19:43:54Z] roll=75 line 69/75 — I'll have what she's having.
