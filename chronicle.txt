@@ -4460,3 +4460,5 @@ and our sacred Honor.
 [2026-12-23 19:43:54Z] roll=75 line 11/75 — Show me the money!
 [2026-12-23 19:43:54Z] roll=75 line 12/75 — How you doin'?
 [2026-12-23 19:43:54Z] roll=75 line 13/75 — Get to the chopper!
+[2026-12-23 19:43:54Z] roll=75 line 14/75 — Let us go on and take the adventure that shall fall to us.
+[2026-12-23 19:43:54Z] roll=75 line 15/75 — Frankly, my dear, I don't give a damn.
