@@ -4518,3 +4518,5 @@ and our sacred Honor.
 [2026-12-23 19:43:54Z] roll=75 line 69/75 — I'll have what she's having.
 [2026-12-23 19:43:54Z] roll=75 line 70/75 — You're gonna need a bigger boat.
 [2026-12-23 19:43:54Z] roll=75 line 71/75 — All that is gold does not glitter.
+[2026-12-23 19:43:54Z] roll=75 line 72/75 — It's a-me, Mario!
+[2026-12-23 19:43:54Z] roll=75 line 73/75 — I solemnly swear that I am up to no good.
