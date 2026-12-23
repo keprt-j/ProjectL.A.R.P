@@ -4480,3 +4480,5 @@ and our sacred Honor.
 [2026-12-23 19:43:54Z] roll=75 line 31/75 — I'll get you, my pretty, and your little dog too!
 [2026-12-23 19:43:54Z] roll=75 line 32/75 — This is the way.
 [2026-12-23 19:43:54Z] roll=75 line 33/75 — Life is like a box of chocolates.
+[2026-12-23 19:43:54Z] roll=75 line 34/75 — Life is like a box of chocolates.
+[2026-12-23 19:43:54Z] roll=75 line 35/75 — Nobody puts Baby in a corner.
