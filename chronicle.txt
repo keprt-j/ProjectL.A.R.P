@@ -4498,3 +4498,5 @@ and our sacred Honor.
 [2026-12-23 19:43:54Z] roll=75 line 49/75 — Live long and prosper.
 [2026-12-23 19:43:54Z] roll=75 line 50/75 — Let us go on and take the adventure that shall fall to us.
 [2026-12-23 19:43:54Z] roll=75 line 51/75 — Pay no attention to that man behind the curtain.
+[2026-12-23 19:43:54Z] roll=75 line 52/75 — Elementary, my dear Watson.
+[2026-12-23 19:43:54Z] roll=75 line 53/75 — I'll have what she's having.
