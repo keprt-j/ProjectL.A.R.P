@@ -4456,3 +4456,5 @@ and our sacred Honor.
 [2026-12-23 19:43:54Z] roll=75 line 7/75 — I'll have what she's having.
 [2026-12-23 19:43:54Z] roll=75 line 8/75 — Would you kindly?
 [2026-12-23 19:43:54Z] roll=75 line 9/75 — The first rule of Fight Club is: you do not talk about Fight Club.
+[2026-12-23 19:43:54Z] roll=75 line 10/75 — Not all those who wander are lost.
+[2026-12-23 19:43:54Z] roll=75 line 11/75 — Show me the money!
