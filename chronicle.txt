@@ -4500,3 +4500,5 @@ and our sacred Honor.
 [2026-12-23 19:43:54Z] roll=75 line 51/75 — Pay no attention to that man behind the curtain.
 [2026-12-23 19:43:54Z] roll=75 line 52/75 — Elementary, my dear Watson.
 [2026-12-23 19:43:54Z] roll=75 line 53/75 — I'll have what she's having.
+[2026-12-23 19:43:54Z] roll=75 line 54/75 — All your base are belong to us.
+[2026-12-23 19:43:54Z] roll=75 line 55/75 — Finish him!
