@@ -4468,3 +4468,5 @@ and our sacred Honor.
 [2026-12-23 19:43:54Z] roll=75 line 19/75 — Say hello to my little friend!
 [2026-12-23 19:43:54Z] roll=75 line 20/75 — Snakes. Why did it have to be snakes?
 [2026-12-23 19:43:54Z] roll=75 line 21/75 — Just keep swimming.
+[2026-12-23 19:43:54Z] roll=75 line 22/75 — Valar morghulis.
+[2026-12-23 19:43:54Z] roll=75 line 23/75 — Space: the final frontier.
