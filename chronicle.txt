@@ -4502,3 +4502,5 @@ and our sacred Honor.
 [2026-12-23 19:43:54Z] roll=75 line 53/75 — I'll have what she's having.
 [2026-12-23 19:43:54Z] roll=75 line 54/75 — All your base are belong to us.
 [2026-12-23 19:43:54Z] roll=75 line 55/75 — Finish him!
+[2026-12-23 19:43:54Z] roll=75 line 56/75 — The first rule of Fight Club is: you do not talk about Fight Club.
+[2026-12-23 19:43:54Z] roll=75 line 57/75 — My precious.
