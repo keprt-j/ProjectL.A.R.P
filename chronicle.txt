@@ -4486,3 +4486,5 @@ and our sacred Honor.
 [2026-12-23 19:43:54Z] roll=75 line 37/75 — Bazinga!
 [2026-12-23 19:43:54Z] roll=75 line 38/75 — The name's Bond. James Bond.
 [2026-12-23 19:43:54Z] roll=75 line 39/75 — After all, tomorrow is another day!
+[2026-12-23 19:43:54Z] roll=75 line 40/75 — In a hole in the ground there lived a hobbit.
+[2026-12-23 19:43:54Z] roll=75 line 41/75 — Winter is coming.
