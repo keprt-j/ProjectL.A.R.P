@@ -4472,3 +4472,5 @@ and our sacred Honor.
 [2026-12-23 19:43:54Z] roll=75 line 23/75 — Space: the final frontier.
 [2026-12-23 19:43:54Z] roll=75 line 24/75 — That's what she said.
 [2026-12-23 19:43:54Z] roll=75 line 25/75 — On Wednesdays we wear pink.
+[2026-12-23 19:43:54Z] roll=75 line 26/75 — Hakuna Matata.
+[2026-12-23 19:43:54Z] roll=75 line 27/75 — Finish him!
