@@ -4527,3 +4527,5 @@ and our sacred Honor.
 [2026-12-24 19:42:16Z] roll=13 line 3/13 — That's what she said.
 [2026-12-24 19:42:16Z] roll=13 line 4/13 — I am the one who knocks.
 [2026-12-24 19:42:16Z] roll=13 line 5/13 — Great Scott!
+[2026-12-24 19:42:16Z] roll=13 line 6/13 — All your base are belong to us.
+[2026-12-24 19:42:16Z] roll=13 line 7/13 — I feel the need—the need for speed!
