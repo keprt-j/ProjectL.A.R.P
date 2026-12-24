@@ -4525,3 +4525,5 @@ and our sacred Honor.
 [2026-12-24 19:42:16Z] roll=13 line 1/13 — How you doin'?
 [2026-12-24 19:42:16Z] roll=13 line 2/13 — Hakuna Matata.
 [2026-12-24 19:42:16Z] roll=13 line 3/13 — That's what she said.
+[2026-12-24 19:42:16Z] roll=13 line 4/13 — I am the one who knocks.
+[2026-12-24 19:42:16Z] roll=13 line 5/13 — Great Scott!
