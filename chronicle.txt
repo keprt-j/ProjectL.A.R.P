@@ -4529,3 +4529,5 @@ and our sacred Honor.
 [2026-12-24 19:42:16Z] roll=13 line 5/13 — Great Scott!
 [2026-12-24 19:42:16Z] roll=13 line 6/13 — All your base are belong to us.
 [2026-12-24 19:42:16Z] roll=13 line 7/13 — I feel the need—the need for speed!
+[2026-12-24 19:42:16Z] roll=13 line 8/13 — To boldly go where no one has gone before.
+[2026-12-24 19:42:16Z] roll=13 line 9/13 — Here's looking at you, kid.
