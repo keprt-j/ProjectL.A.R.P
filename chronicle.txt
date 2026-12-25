@@ -4552,3 +4552,5 @@ and our sacred Honor.
 [2026-12-25 19:29:18Z] roll=75 line 15/75 — Clear eyes, full hearts, can't lose.
 [2026-12-25 19:29:18Z] roll=75 line 16/75 — Here's looking at you, kid.
 [2026-12-25 19:29:18Z] roll=75 line 17/75 — I'll be back.
+[2026-12-25 19:29:18Z] roll=75 line 18/75 — A man chooses. A slave obeys.
+[2026-12-25 19:29:18Z] roll=75 line 19/75 — I feel the need—the need for speed!
