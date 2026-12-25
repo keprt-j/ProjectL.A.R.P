@@ -4542,3 +4542,5 @@ and our sacred Honor.
 [2026-12-25 19:29:18Z] roll=75 line 5/75 — Nobody puts Baby in a corner.
 [2026-12-25 19:29:18Z] roll=75 line 6/75 — I'll get you, my pretty, and your little dog too!
 [2026-12-25 19:29:18Z] roll=75 line 7/75 — Toto, I've a feeling we're not in Kansas anymore.
+[2026-12-25 19:29:18Z] roll=75 line 8/75 — Say hello to my little friend!
+[2026-12-25 19:29:18Z] roll=75 line 9/75 — We were on a break!
