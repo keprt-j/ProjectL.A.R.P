@@ -4578,3 +4578,5 @@ and our sacred Honor.
 [2026-12-25 19:29:18Z] roll=75 line 41/75 — Pay no attention to that man behind the curtain.
 [2026-12-25 19:29:18Z] roll=75 line 42/75 — Winter is coming.
 [2026-12-25 19:29:18Z] roll=75 line 43/75 — Why so serious?
+[2026-12-25 19:29:18Z] roll=75 line 44/75 — There's a snake in my boots!
+[2026-12-25 19:29:18Z] roll=75 line 45/75 — War. War never changes.
