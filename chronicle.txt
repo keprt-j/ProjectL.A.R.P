@@ -4580,3 +4580,5 @@ and our sacred Honor.
 [2026-12-25 19:29:18Z] roll=75 line 43/75 — Why so serious?
 [2026-12-25 19:29:18Z] roll=75 line 44/75 — There's a snake in my boots!
 [2026-12-25 19:29:18Z] roll=75 line 45/75 — War. War never changes.
+[2026-12-25 19:29:18Z] roll=75 line 46/75 — It's alive! It's alive!
+[2026-12-25 19:29:18Z] roll=75 line 47/75 — Here's Johnny!
