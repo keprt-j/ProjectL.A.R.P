@@ -4562,3 +4562,5 @@ and our sacred Honor.
 [2026-12-25 19:29:18Z] roll=75 line 25/75 — I am the one who knocks.
 [2026-12-25 19:29:18Z] roll=75 line 26/75 — Nothing is true, everything is permitted.
 [2026-12-25 19:29:18Z] roll=75 line 27/75 — Do or do not. There is no try.
+[2026-12-25 19:29:18Z] roll=75 line 28/75 — The first rule of Fight Club is: you do not talk about Fight Club.
+[2026-12-25 19:29:18Z] roll=75 line 29/75 — My precious.
