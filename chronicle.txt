@@ -4606,3 +4606,5 @@ and our sacred Honor.
 [2026-12-25 19:29:18Z] roll=75 line 69/75 — Resistance is futile.
 [2026-12-25 19:29:18Z] roll=75 line 70/75 — I'm going to make him an offer he can't refuse.
 [2026-12-25 19:29:18Z] roll=75 line 71/75 — Frankly, my dear, I don't give a damn.
+[2026-12-25 19:29:18Z] roll=75 line 72/75 — That is so fetch.
+[2026-12-25 19:29:18Z] roll=75 line 73/75 — I drink your milkshake!
