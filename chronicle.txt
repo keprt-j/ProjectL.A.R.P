@@ -4568,3 +4568,5 @@ and our sacred Honor.
 [2026-12-25 19:29:18Z] roll=75 line 31/75 — With great power comes great responsibility.
 [2026-12-25 19:29:18Z] roll=75 line 32/75 — All that is gold does not glitter.
 [2026-12-25 19:29:18Z] roll=75 line 33/75 — There's a snake in my boots!
+[2026-12-25 19:29:18Z] roll=75 line 34/75 — Elementary, my dear Watson.
+[2026-12-25 19:29:18Z] roll=75 line 35/75 — The first rule of Fight Club is: you do not talk about Fight Club.
