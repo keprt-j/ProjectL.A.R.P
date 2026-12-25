@@ -4582,3 +4582,5 @@ and our sacred Honor.
 [2026-12-25 19:29:18Z] roll=75 line 45/75 — War. War never changes.
 [2026-12-25 19:29:18Z] roll=75 line 46/75 — It's alive! It's alive!
 [2026-12-25 19:29:18Z] roll=75 line 47/75 — Here's Johnny!
+[2026-12-25 19:29:18Z] roll=75 line 48/75 — Here's Johnny!
+[2026-12-25 19:29:18Z] roll=75 line 49/75 — Let us go on and take the adventure that shall fall to us.
