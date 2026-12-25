@@ -4556,3 +4556,5 @@ and our sacred Honor.
 [2026-12-25 19:29:18Z] roll=75 line 19/75 — I feel the need—the need for speed!
 [2026-12-25 19:29:18Z] roll=75 line 20/75 — It's a-me, Mario!
 [2026-12-25 19:29:18Z] roll=75 line 21/75 — After all, tomorrow is another day!
+[2026-12-25 19:29:18Z] roll=75 line 22/75 — I'll have what she's having.
+[2026-12-25 19:29:18Z] roll=75 line 23/75 — Space: the final frontier.
