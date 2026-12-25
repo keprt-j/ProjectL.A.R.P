@@ -4564,3 +4564,5 @@ and our sacred Honor.
 [2026-12-25 19:29:18Z] roll=75 line 27/75 — Do or do not. There is no try.
 [2026-12-25 19:29:18Z] roll=75 line 28/75 — The first rule of Fight Club is: you do not talk about Fight Club.
 [2026-12-25 19:29:18Z] roll=75 line 29/75 — My precious.
+[2026-12-25 19:29:18Z] roll=75 line 30/75 — War. War never changes.
+[2026-12-25 19:29:18Z] roll=75 line 31/75 — With great power comes great responsibility.
