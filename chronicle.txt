@@ -4584,3 +4584,5 @@ and our sacred Honor.
 [2026-12-25 19:29:18Z] roll=75 line 47/75 — Here's Johnny!
 [2026-12-25 19:29:18Z] roll=75 line 48/75 — Here's Johnny!
 [2026-12-25 19:29:18Z] roll=75 line 49/75 — Let us go on and take the adventure that shall fall to us.
+[2026-12-25 19:29:18Z] roll=75 line 50/75 — Just keep swimming.
+[2026-12-25 19:29:18Z] roll=75 line 51/75 — Clear eyes, full hearts, can't lose.
