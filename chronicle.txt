@@ -4572,3 +4572,5 @@ and our sacred Honor.
 [2026-12-25 19:29:18Z] roll=75 line 35/75 — The first rule of Fight Club is: you do not talk about Fight Club.
 [2026-12-25 19:29:18Z] roll=75 line 36/75 — I drink your milkshake!
 [2026-12-25 19:29:18Z] roll=75 line 37/75 — Clear eyes, full hearts, can't lose.
+[2026-12-25 19:29:18Z] roll=75 line 38/75 — It was the best of times, it was the worst of times.
+[2026-12-25 19:29:18Z] roll=75 line 39/75 — The cake is a lie.
