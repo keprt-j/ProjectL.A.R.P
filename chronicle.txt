@@ -4594,3 +4594,5 @@ and our sacred Honor.
 [2026-12-25 19:29:18Z] roll=75 line 57/75 — The truth is out there.
 [2026-12-25 19:29:18Z] roll=75 line 58/75 — A man chooses. A slave obeys.
 [2026-12-25 19:29:18Z] roll=75 line 59/75 — I can do this all day.
+[2026-12-25 19:29:18Z] roll=75 line 60/75 — Get to the chopper!
+[2026-12-25 19:29:18Z] roll=75 line 61/75 — Make it so.
