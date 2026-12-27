@@ -4639,3 +4639,5 @@ and our sacred Honor.
 [2026-12-27 18:37:34Z] roll=40 line 26/40 — It's dangerous to go alone! Take this.
 [2026-12-27 18:37:34Z] roll=40 line 27/40 — Praise the Sun!
 [2026-12-27 18:37:34Z] roll=40 line 28/40 — You can't handle the truth!
+[2026-12-27 18:37:34Z] roll=40 line 29/40 — The truth is out there.
+[2026-12-27 18:37:34Z] roll=40 line 30/40 — Do or do not. There is no try.
