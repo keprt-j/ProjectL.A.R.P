@@ -4647,3 +4647,5 @@ and our sacred Honor.
 [2026-12-27 18:37:34Z] roll=40 line 34/40 — Call me Ishmael.
 [2026-12-27 18:37:34Z] roll=40 line 35/40 — Toto, I've a feeling we're not in Kansas anymore.
 [2026-12-27 18:37:34Z] roll=40 line 36/40 — Keep your friends close, but your enemies closer.
+[2026-12-27 18:37:34Z] roll=40 line 37/40 — I'll have what she's having.
+[2026-12-27 18:37:34Z] roll=40 line 38/40 — Say hello to my little friend!
