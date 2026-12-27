@@ -4621,3 +4621,5 @@ and our sacred Honor.
 [2026-12-27 18:37:34Z] roll=40 line 8/40 — Just keep swimming.
 [2026-12-27 18:37:34Z] roll=40 line 9/40 — Avengers, assemble!
 [2026-12-27 18:37:34Z] roll=40 line 10/40 — Finish him!
+[2026-12-27 18:37:34Z] roll=40 line 11/40 — I drink and I know things.
+[2026-12-27 18:37:34Z] roll=40 line 12/40 — That's what she said.
