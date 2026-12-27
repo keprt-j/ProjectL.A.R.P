@@ -4625,3 +4625,5 @@ and our sacred Honor.
 [2026-12-27 18:37:34Z] roll=40 line 12/40 — That's what she said.
 [2026-12-27 18:37:34Z] roll=40 line 13/40 — The spice must flow.
 [2026-12-27 18:37:34Z] roll=40 line 14/40 — Frankly, my dear, I don't give a damn.
+[2026-12-27 18:37:34Z] roll=40 line 15/40 — Shaken, not stirred.
+[2026-12-27 18:37:34Z] roll=40 line 16/40 — War. War never changes.
