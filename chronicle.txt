@@ -4631,3 +4631,5 @@ and our sacred Honor.
 [2026-12-27 18:37:34Z] roll=40 line 18/40 — You had me at hello.
 [2026-12-27 18:37:34Z] roll=40 line 19/40 — You had me at hello.
 [2026-12-27 18:37:34Z] roll=40 line 20/40 — Keep your friends close, but your enemies closer.
+[2026-12-27 18:37:34Z] roll=40 line 21/40 — All your base are belong to us.
+[2026-12-27 18:37:34Z] roll=40 line 22/40 — Frankly, my dear, I don't give a damn.
