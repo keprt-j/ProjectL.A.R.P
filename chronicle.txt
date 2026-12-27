@@ -4641,3 +4641,5 @@ and our sacred Honor.
 [2026-12-27 18:37:34Z] roll=40 line 28/40 — You can't handle the truth!
 [2026-12-27 18:37:34Z] roll=40 line 29/40 — The truth is out there.
 [2026-12-27 18:37:34Z] roll=40 line 30/40 — Do or do not. There is no try.
+[2026-12-27 18:37:34Z] roll=40 line 31/40 — It's a-me, Mario!
+[2026-12-27 18:37:34Z] roll=40 line 32/40 — It's a-me, Mario!
