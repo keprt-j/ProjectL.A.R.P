@@ -4617,3 +4617,5 @@ and our sacred Honor.
 [2026-12-27 18:37:34Z] roll=40 line 4/40 — Would you kindly?
 [2026-12-27 18:37:34Z] roll=40 line 5/40 — It's dangerous to go alone! Take this.
 [2026-12-27 18:37:34Z] roll=40 line 6/40 — Bazinga!
+[2026-12-27 18:37:34Z] roll=40 line 7/40 — Not all those who wander are lost.
+[2026-12-27 18:37:34Z] roll=40 line 8/40 — Just keep swimming.
