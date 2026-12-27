@@ -4615,3 +4615,5 @@ and our sacred Honor.
 [2026-12-27 18:37:34Z] roll=40 line 2/40 — The spice must flow.
 [2026-12-27 18:37:34Z] roll=40 line 3/40 — Why so serious?
 [2026-12-27 18:37:34Z] roll=40 line 4/40 — Would you kindly?
+[2026-12-27 18:37:34Z] roll=40 line 5/40 — It's dangerous to go alone! Take this.
+[2026-12-27 18:37:34Z] roll=40 line 6/40 — Bazinga!
