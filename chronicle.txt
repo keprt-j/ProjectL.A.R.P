@@ -4619,3 +4619,5 @@ and our sacred Honor.
 [2026-12-27 18:37:34Z] roll=40 line 6/40 — Bazinga!
 [2026-12-27 18:37:34Z] roll=40 line 7/40 — Not all those who wander are lost.
 [2026-12-27 18:37:34Z] roll=40 line 8/40 — Just keep swimming.
+[2026-12-27 18:37:34Z] roll=40 line 9/40 — Avengers, assemble!
+[2026-12-27 18:37:34Z] roll=40 line 10/40 — Finish him!
