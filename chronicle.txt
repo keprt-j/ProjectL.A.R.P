@@ -4668,3 +4668,5 @@ and our sacred Honor.
 [2026-12-29 20:59:16Z] roll=48 line 14/48 — Valar morghulis.
 [2026-12-29 20:59:16Z] roll=48 line 15/48 — The first rule of Fight Club is: you do not talk about Fight Club.
 [2026-12-29 20:59:16Z] roll=48 line 16/48 — I'll have what she's having.
+[2026-12-29 20:59:16Z] roll=48 line 17/48 — Toto, I've a feeling we're not in Kansas anymore.
+[2026-12-29 20:59:16Z] roll=48 line 18/48 — Do a barrel roll!
