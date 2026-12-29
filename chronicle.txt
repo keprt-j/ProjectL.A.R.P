@@ -4696,3 +4696,5 @@ and our sacred Honor.
 [2026-12-29 20:59:16Z] roll=48 line 42/48 — There's a snake in my boots!
 [2026-12-29 20:59:16Z] roll=48 line 43/48 — How you doin'?
 [2026-12-29 20:59:16Z] roll=48 line 44/48 — That'll do, pig. That'll do.
+[2026-12-29 20:59:16Z] roll=48 line 45/48 — Not all those who wander are lost.
+[2026-12-29 20:59:16Z] roll=48 line 46/48 — Live long and prosper.
