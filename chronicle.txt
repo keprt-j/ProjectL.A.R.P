@@ -4662,3 +4662,5 @@ and our sacred Honor.
 [2026-12-29 20:59:16Z] roll=48 line 8/48 — Avengers, assemble!
 [2026-12-29 20:59:16Z] roll=48 line 9/48 — I'll be back.
 [2026-12-29 20:59:16Z] roll=48 line 10/48 — There's no place like home.
+[2026-12-29 20:59:16Z] roll=48 line 11/48 — Make it so.
+[2026-12-29 20:59:16Z] roll=48 line 12/48 — This is the way.
