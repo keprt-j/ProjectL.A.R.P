@@ -4654,3 +4654,5 @@ and our sacred Honor.
 [2026-12-28 23:33:37Z] roll=93 line 1/1 — All your base are belong to us.
 [2026-12-29 20:59:16Z] roll=48 line 1/48 — In a hole in the ground there lived a hobbit.
 [2026-12-29 20:59:16Z] roll=48 line 2/48 — Get to the chopper!
+[2026-12-29 20:59:16Z] roll=48 line 3/48 — I am the one who knocks.
+[2026-12-29 20:59:16Z] roll=48 line 4/48 — I feel the need—the need for speed!
