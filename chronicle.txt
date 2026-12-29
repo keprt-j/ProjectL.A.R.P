@@ -4676,3 +4676,5 @@ and our sacred Honor.
 [2026-12-29 20:59:16Z] roll=48 line 22/48 — Toto, I've a feeling we're not in Kansas anymore.
 [2026-12-29 20:59:16Z] roll=48 line 23/48 — I'll get you, my pretty, and your little dog too!
 [2026-12-29 20:59:16Z] roll=48 line 24/48 — Call me Ishmael.
+[2026-12-29 20:59:16Z] roll=48 line 25/48 — We were on a break!
+[2026-12-29 20:59:16Z] roll=48 line 26/48 — In a hole in the ground there lived a hobbit.
