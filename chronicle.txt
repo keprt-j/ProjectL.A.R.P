@@ -4674,3 +4674,5 @@ and our sacred Honor.
 [2026-12-29 20:59:16Z] roll=48 line 20/48 — I used to be an adventurer like you. Then I took an arrow in the knee.
 [2026-12-29 20:59:16Z] roll=48 line 21/48 — Call me Ishmael.
 [2026-12-29 20:59:16Z] roll=48 line 22/48 — Toto, I've a feeling we're not in Kansas anymore.
+[2026-12-29 20:59:16Z] roll=48 line 23/48 — I'll get you, my pretty, and your little dog too!
+[2026-12-29 20:59:16Z] roll=48 line 24/48 — Call me Ishmael.
