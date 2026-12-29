@@ -4664,3 +4664,5 @@ and our sacred Honor.
 [2026-12-29 20:59:16Z] roll=48 line 10/48 — There's no place like home.
 [2026-12-29 20:59:16Z] roll=48 line 11/48 — Make it so.
 [2026-12-29 20:59:16Z] roll=48 line 12/48 — This is the way.
+[2026-12-29 20:59:16Z] roll=48 line 13/48 — Snakes. Why did it have to be snakes?
+[2026-12-29 20:59:16Z] roll=48 line 14/48 — Valar morghulis.
