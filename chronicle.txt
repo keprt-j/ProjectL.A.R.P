@@ -4688,3 +4688,5 @@ and our sacred Honor.
 [2026-12-29 20:59:16Z] roll=48 line 34/48 — Would you kindly?
 [2026-12-29 20:59:16Z] roll=48 line 35/48 — Make it so.
 [2026-12-29 20:59:16Z] roll=48 line 36/48 — We didn't know we were making memories, we just knew we were having fun.
+[2026-12-29 20:59:16Z] roll=48 line 37/48 — Nobody puts Baby in a corner.
+[2026-12-29 20:59:16Z] roll=48 line 38/48 — All that is gold does not glitter.
