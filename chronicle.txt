@@ -4698,3 +4698,5 @@ and our sacred Honor.
 [2026-12-29 20:59:16Z] roll=48 line 44/48 — That'll do, pig. That'll do.
 [2026-12-29 20:59:16Z] roll=48 line 45/48 — Not all those who wander are lost.
 [2026-12-29 20:59:16Z] roll=48 line 46/48 — Live long and prosper.
+[2026-12-29 20:59:16Z] roll=48 line 47/48 — Carpe diem. Seize the day.
+[2026-12-29 20:59:16Z] roll=48 line 48/48 — I see dead people.
