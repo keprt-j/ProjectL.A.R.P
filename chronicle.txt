@@ -4883,3 +4883,5 @@ and our sacred Honor.
 [2026-12-31 20:43:35Z] roll=79 line 25/79 — Life is like a box of chocolates.
 [2026-12-31 20:43:35Z] roll=79 line 26/79 — Space: the final frontier.
 [2026-12-31 20:43:35Z] roll=79 line 27/79 — Here's Johnny!
+[2026-12-31 20:43:35Z] roll=79 line 28/79 — To infinity and beyond!
+[2026-12-31 20:43:35Z] roll=79 line 29/79 — Fear is the mind-killer.
