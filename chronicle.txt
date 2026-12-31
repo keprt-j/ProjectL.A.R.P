@@ -4907,3 +4907,5 @@ and our sacred Honor.
 [2026-12-31 20:43:35Z] roll=79 line 49/79 — Let us go on and take the adventure that shall fall to us.
 [2026-12-31 20:43:35Z] roll=79 line 50/79 — Finish him!
 [2026-12-31 20:43:35Z] roll=79 line 51/79 — Clear eyes, full hearts, can't lose.
+[2026-12-31 20:43:35Z] roll=79 line 52/79 — It was the best of times, it was the worst of times.
+[2026-12-31 20:43:35Z] roll=79 line 53/79 — That'll do, pig. That'll do.
