@@ -4859,3 +4859,5 @@ and our sacred Honor.
 [2026-12-31 20:43:35Z] roll=79 line 1/79 — The name's Bond. James Bond.
 [2026-12-31 20:43:35Z] roll=79 line 2/79 — Hasta la vista, baby.
 [2026-12-31 20:43:35Z] roll=79 line 3/79 — Winter is coming.
+[2026-12-31 20:43:35Z] roll=79 line 4/79 — War. War never changes.
+[2026-12-31 20:43:35Z] roll=79 line 5/79 — Hakuna Matata.
