@@ -4867,3 +4867,5 @@ and our sacred Honor.
 [2026-12-31 20:43:35Z] roll=79 line 9/79 — Valar morghulis.
 [2026-12-31 20:43:35Z] roll=79 line 10/79 — Elementary, my dear Watson.
 [2026-12-31 20:43:35Z] roll=79 line 11/79 — War. War never changes.
+[2026-12-31 20:43:35Z] roll=79 line 12/79 — I drink and I know things.
+[2026-12-31 20:43:35Z] roll=79 line 13/79 — Here's looking at you, kid.
