@@ -4911,3 +4911,5 @@ and our sacred Honor.
 [2026-12-31 20:43:35Z] roll=79 line 53/79 — That'll do, pig. That'll do.
 [2026-12-31 20:43:35Z] roll=79 line 54/79 — Let us go on and take the adventure that shall fall to us.
 [2026-12-31 20:43:35Z] roll=79 line 55/79 — Would you kindly?
+[2026-12-31 20:43:35Z] roll=79 line 56/79 — Houston, we have a problem.
+[2026-12-31 20:43:35Z] roll=79 line 57/79 — All that is gold does not glitter.
