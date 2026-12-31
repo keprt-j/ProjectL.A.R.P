@@ -4895,3 +4895,5 @@ and our sacred Honor.
 [2026-12-31 20:43:35Z] roll=79 line 37/79 — There's no place like home.
 [2026-12-31 20:43:35Z] roll=79 line 38/79 — All your base are belong to us.
 [2026-12-31 20:43:35Z] roll=79 line 39/79 — You're gonna need a bigger boat.
+[2026-12-31 20:43:35Z] roll=79 line 40/79 — So it goes.
+[2026-12-31 20:43:35Z] roll=79 line 41/79 — Toto, I've a feeling we're not in Kansas anymore.
