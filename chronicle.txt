@@ -4865,3 +4865,5 @@ and our sacred Honor.
 [2026-12-31 20:43:35Z] roll=79 line 7/79 — I am the one who knocks.
 [2026-12-31 20:43:35Z] roll=79 line 8/79 — Snakes. Why did it have to be snakes?
 [2026-12-31 20:43:35Z] roll=79 line 9/79 — Valar morghulis.
+[2026-12-31 20:43:35Z] roll=79 line 10/79 — Elementary, my dear Watson.
+[2026-12-31 20:43:35Z] roll=79 line 11/79 — War. War never changes.
