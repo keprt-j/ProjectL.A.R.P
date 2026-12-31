@@ -4891,3 +4891,5 @@ and our sacred Honor.
 [2026-12-31 20:43:35Z] roll=79 line 33/79 — How you doin'?
 [2026-12-31 20:43:35Z] roll=79 line 34/79 — Go ahead, make my day.
 [2026-12-31 20:43:35Z] roll=79 line 35/79 — Shaken, not stirred.
+[2026-12-31 20:43:35Z] roll=79 line 36/79 — I drink and I know things.
+[2026-12-31 20:43:35Z] roll=79 line 37/79 — There's no place like home.
