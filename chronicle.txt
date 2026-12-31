@@ -4897,3 +4897,5 @@ and our sacred Honor.
 [2026-12-31 20:43:35Z] roll=79 line 39/79 — You're gonna need a bigger boat.
 [2026-12-31 20:43:35Z] roll=79 line 40/79 — So it goes.
 [2026-12-31 20:43:35Z] roll=79 line 41/79 — Toto, I've a feeling we're not in Kansas anymore.
+[2026-12-31 20:43:35Z] roll=79 line 42/79 — Toto, I've a feeling we're not in Kansas anymore.
+[2026-12-31 20:43:35Z] roll=79 line 43/79 — Frankly, my dear, I don't give a damn.
