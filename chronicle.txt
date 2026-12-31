@@ -4921,3 +4921,5 @@ and our sacred Honor.
 [2026-12-31 20:43:35Z] roll=79 line 63/79 — You died.
 [2026-12-31 20:43:35Z] roll=79 line 64/79 — Keep your friends close, but your enemies closer.
 [2026-12-31 20:43:35Z] roll=79 line 65/79 — I'll have what she's having.
+[2026-12-31 20:43:35Z] roll=79 line 66/79 — Do a barrel roll!
+[2026-12-31 20:43:35Z] roll=79 line 67/79 — Hakuna Matata.
