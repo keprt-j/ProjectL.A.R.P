@@ -4861,3 +4861,5 @@ and our sacred Honor.
 [2026-12-31 20:43:35Z] roll=79 line 3/79 — Winter is coming.
 [2026-12-31 20:43:35Z] roll=79 line 4/79 — War. War never changes.
 [2026-12-31 20:43:35Z] roll=79 line 5/79 — Hakuna Matata.
+[2026-12-31 20:43:35Z] roll=79 line 6/79 — I am the one who knocks.
+[2026-12-31 20:43:35Z] roll=79 line 7/79 — I am the one who knocks.
