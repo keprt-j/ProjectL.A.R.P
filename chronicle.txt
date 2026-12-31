@@ -4919,3 +4919,5 @@ and our sacred Honor.
 [2026-12-31 20:43:35Z] roll=79 line 61/79 — Toto, I've a feeling we're not in Kansas anymore.
 [2026-12-31 20:43:35Z] roll=79 line 62/79 — I used to be an adventurer like you. Then I took an arrow in the knee.
 [2026-12-31 20:43:35Z] roll=79 line 63/79 — You died.
+[2026-12-31 20:43:35Z] roll=79 line 64/79 — Keep your friends close, but your enemies closer.
+[2026-12-31 20:43:35Z] roll=79 line 65/79 — I'll have what she's having.
