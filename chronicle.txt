@@ -4871,3 +4871,5 @@ and our sacred Honor.
 [2026-12-31 20:43:35Z] roll=79 line 13/79 — Here's looking at you, kid.
 [2026-12-31 20:43:35Z] roll=79 line 14/79 — The cake is a lie.
 [2026-12-31 20:43:35Z] roll=79 line 15/79 — I'll have what she's having.
+[2026-12-31 20:43:35Z] roll=79 line 16/79 — Say my name.
+[2026-12-31 20:43:35Z] roll=79 line 17/79 — Nobody puts Baby in a corner.
