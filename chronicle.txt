@@ -4929,3 +4929,5 @@ and our sacred Honor.
 [2026-12-31 20:43:35Z] roll=79 line 71/79 — It was the best of times, it was the worst of times.
 [2026-12-31 20:43:35Z] roll=79 line 72/79 — That's what she said.
 [2026-12-31 20:43:35Z] roll=79 line 73/79 — Snakes. Why did it have to be snakes?
+[2026-12-31 20:43:35Z] roll=79 line 74/79 — Elementary, my dear Watson.
+[2026-12-31 20:43:35Z] roll=79 line 75/79 — Nothing is true, everything is permitted.
